@@ -7,7 +7,7 @@
 # species (count per source, FishBase/SeaLifeBase distribution in the recipe
 # regions, water type, guide), the highlights that stayed out, the species
 # around each level boundary, the comparison with the guides both ways, the
-# excluded candidates with their reason and the names nobody resolved; then
+# number of excluded candidates per reason and the names nobody resolved; then
 # a section of the same kind per extra subdeck (deckbuilder/extra.py),
 # without the guide comparison.
 #
@@ -147,9 +147,7 @@ class Report:
         self.out("## Übersicht")
         self.out()
         self.out(f"- Arten der Reihenfolge-Quelle, aufgelöst: {len(s.candidates)}; nicht aufgelöst: {len(s.unresolved)}")
-        self.out(f"- ausgeschlossen: {len(s.excluded)}")
-        for reason, n in Counter(reason for _, reason, _ in s.excluded).most_common():
-            self.out(f"  - {reason}: {n}")
+        self.render_excluded()
         self.out(f"- Kandidaten nach den Filtern: {len(s.ranked)}")
         sizes = ", ".join(f"Level {n}: {len(level)}" for n, level in enumerate(s.levels, 1))
         minimums = self.recipe.get("levelMinCounts")
@@ -263,10 +261,6 @@ class Report:
                      + (": " + ", ".join(f"*{escape(n)}*" for n in removed) if removed else ""))
             self.out()
 
-        self.out("## Ausgeschlossene Kandidaten")
-        self.out()
-        self.render_excluded()
-
         for extra in self.extras:
             self.render_extra(extra)
 
@@ -371,6 +365,7 @@ class Report:
         self.out()
         for note in self.notes:
             self.out(f"- {note}")
+        self.render_excluded()
         self.out()
         if s.rejected_highlights:
             self.out("**Verworfene Highlights:**")
@@ -400,9 +395,6 @@ class Report:
             for species_id in after:
                 self.row(species_id, [self.classes.get(species_id, "?"), "nein"])
         self.out()
-        self.out("## Ausgeschlossene Kandidaten")
-        self.out()
-        self.render_excluded()
         self.out("## Nicht aufgelöste Namen")
         self.out()
         if s.unresolved:
@@ -416,20 +408,11 @@ class Report:
         self.out()
 
     def render_excluded(self):
-        s = self.s
-        if s.excluded:
-            self.out("<details><summary>" + f"{len(s.excluded)} Arten" + "</summary>")
-            self.out()
-            self.out(f"| Art | {self.order_label} | Wasser | Grund |")
-            self.out("|---|---|---|---|")
-            for species_id, reason, detail in s.excluded:
-                self.out(f"| *{escape(self.names[species_id])}* | {number(s.candidates[species_id].count)} | "
-                         f"{water_label(self.flags.get(species_id))} | {reason} ({detail}) |")
-            self.out()
-            self.out("</details>")
-        else:
-            self.out("Keine.")
-        self.out()
+        """How many candidates each reason took out; by name only the ones
+        a person took out (render_hand_excluded)."""
+        self.out(f"- ausgeschlossen: {len(self.s.excluded)}")
+        for reason, n in Counter(reason for _, reason, _ in self.s.excluded).most_common():
+            self.out(f"  - {reason}: {n}")
 
     def species_list(self, ids):
         return ", ".join(f"*{escape(self.names[i])}*" for i in ids) or "keine"
