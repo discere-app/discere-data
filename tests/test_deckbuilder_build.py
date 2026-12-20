@@ -194,12 +194,12 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(self.deck()["speciesNames"], [n for level in levels for n in level])
 
     # (c)
-    def test_excluded_candidates_are_reported_with_reason(self):
+    def test_excluded_candidates_are_counted_by_reason(self):
         self.run_build()
-        report = self.report()
-        self.assertIn("| *Zeta six* | 50 | Süß | kein Meeresfisch", report)
-        self.assertIn("| *Eta seven* | 40 | Brack | kein Meeresfisch", report)
-        self.assertIn("| *Iota nine* | 3 | Meer | zu wenige Nachweise", report)
+        overview = self.report().split("## Übersicht")[1].split("\n## ")[0]
+        self.assertIn("  - kein Meeresfisch: 2\n", overview)
+        self.assertIn("  - zu wenige Nachweise: 1\n", overview)
+        self.assertNotIn("*Zeta six*", self.report())
 
     # (b)
     def test_highlight_without_evidence_stays_out_and_fails_the_run(self):
@@ -414,7 +414,7 @@ class BuildTest(unittest.TestCase):
     # (g)
     def test_guide_comparison_both_ways(self):
         self.run_build()
-        section = self.report().split("## Abgleich mit Führern")[1].split("## Ausgeschlossene")[0]
+        section = self.report().split("## Abgleich mit Führern")[1].split("\n## ")[0]
         suspects = section.split("**Im Deck, nicht im Führer**")[1].split("**Im Führer und häufig")[0]
         candidates = section.split("**Im Führer und häufig")[1]
         for name in ("Beta two", "Delta four", "Nu thirteen", "Theta eight"):

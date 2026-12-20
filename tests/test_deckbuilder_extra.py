@@ -157,13 +157,16 @@ class ExtraSubdeckTest(unittest.TestCase):
         self.assertEqual(extra["speciesNames"], ["Coral one", "Snail tiny", "Clam giant"])
         self.assertEqual(deck["speciesNames"], [n for s in deck["subdecks"] for n in s["speciesNames"]])
 
+    def extra_section(self):
+        return self.report().split("## Subdeck `invertebrates`")[1].split("\n## ")[0]
+
     def test_no_species_is_in_two_subdecks(self):
         self.run_build()
         self.assertEqual(self.subdeck("level-2")["speciesNames"], ["Octo pus"])
         self.assertNotIn("Octo pus", self.subdeck("invertebrates")["speciesNames"])
         names = self.deck()["speciesNames"]
         self.assertEqual(len(names), len(set(names)))
-        self.assertIn("| *Octo pus* | 80 | Meer | schon in einem anderen Subdeck (level-2) |", self.report())
+        self.assertIn("  - schon in einem anderen Subdeck: 1\n", self.extra_section())
 
     def test_a_level_species_cannot_be_a_highlight_of_the_extra_subdeck(self):
         self.write_recipe(self.with_extra(highlights=[{"name": "Octo pus", "reason": "Klug."}]))
@@ -177,13 +180,13 @@ class ExtraSubdeckTest(unittest.TestCase):
         extra = self.subdeck("invertebrates")["speciesNames"]
         self.assertIn("Snail tiny", extra)
         self.assertNotIn("Urchin deep", extra)
-        self.assertIn("| *Urchin deep* | 45 | Meer | nur tiefer als die Tauchgrenze (erst ab 100 m) |", self.report())
+        self.assertIn("  - nur tiefer als die Tauchgrenze: 1\n", self.extra_section())
 
     def test_without_own_filters_the_recipe_filters_apply(self):
         self.write_recipe(self.with_extra(filters=None))
         self.run_build()
         self.assertEqual(self.subdeck("invertebrates")["speciesNames"], ["Coral one", "Sponge five", "Clam giant"])
-        self.assertIn("| *Snail tiny* | 50 | Meer | zu klein (höchstens 1 cm) |", self.report())
+        self.assertIn("  - zu klein: 1\n", self.extra_section())
 
     def test_exclusion_by_hand_and_highlight_count_towards_the_size(self):
         self.run_build()
@@ -205,7 +208,7 @@ class ExtraSubdeckTest(unittest.TestCase):
         section = self.report().split("## Subdeck `invertebrates` (3)")[1]
         self.assertIn("### Arten", section)
         self.assertIn("| Anthozoa |", section)
-        boundary = section.split("### Grenzfälle")[1].split("### Ausgeschlossene")[0]
+        boundary = section.split("### Grenzfälle")[1].split("\n### ")[0]
         self.assertIn("*Sponge five*", boundary.split("**Grenze**")[1])
         self.assertIn("*Snail tiny*", boundary.split("**Grenze**")[0])
         self.assertNotIn("Abgleich", section)
