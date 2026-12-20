@@ -17,13 +17,14 @@ Erzeugt von `scripts/build_deck.py`. Daten bestimmen die Reihenfolge, Verbreitun
 ## Übersicht
 
 - Arten der Reihenfolge-Quelle, aufgelöst: 1585; nicht aufgelöst: 6
-- ausgeschlossen: 558
+- ausgeschlossen: 559
   - zu wenige Nachweise: 496
   - zu klein: 31
   - kein Meeresfisch: 27
   - nur tiefer als die Tauchgrenze: 4
-- Kandidaten nach den Filtern: 1027
-- Deck: 157 Arten (Level 1: 46, Level 2: 60, Level 3: 51); Umfang laut Rezept 40/60/50 plus Highlights
+  - von Hand ausgeschlossen: 1
+- Kandidaten nach den Filtern: 1026
+- Deck: 156 Arten (Level 1: 46, Level 2: 60, Level 3: 50); Umfang laut Rezept 40/60/50 plus Highlights
 - Highlights: 7 im Deck, 0 verworfen
 
 ## Zu entscheiden
@@ -82,32 +83,32 @@ Laut `recipes/inat_names.json`: iNaturalist nennt die Art anders als die Referen
 | *Eviotops dorsogilvus* | *Eviota dorsogilva* | 1 | Umbenennung | https://www.inaturalist.org/taxon_changes/178893 |
 | *Eviotops sigillatus* | *Eviota sigillata* | 1 | Umbenennung | https://www.inaturalist.org/taxon_changes/178924 |
 
-## Von Hand verschoben
+## Von Hand ausgeschlossen
 
-| Art | Rang | iNat | Level | Grund |
-|---|---|---|---|---|
-| *Hippocampus kuda* | 29 | 842 | 3 | Fast alle Beobachtungen stammen aus einem Monitoring in Nouméa, am Great Barrier Reef selbst ist das Seepferdchen kaum beobachtet. |
+| Art | iNat | Grund |
+|---|---|---|
+| *Hippocampus kuda* | 842 | Fast alle Beobachtungen stammen aus einem Monitoring in Nouméa, am Great Barrier Reef selbst ist das Seepferdchen kaum beobachtet. |
 
 ## Highlights
 
 | Highlight | Begründung | Rang | Belege | Status |
 |---|---|---|---|---|
-| *Mobula alfredi* | Der Riffmanta versammelt sich das ganze Jahr an den Putzerstationen von Lady Elliot Island. | 134 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
+| *Mobula alfredi* | Der Riffmanta versammelt sich das ganze Jahr an den Putzerstationen von Lady Elliot Island. | 133 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
 | *Cheilinus undulatus* | Der Napoleon, größter Lippfisch der Welt, ist am Ribbon Reef zahm und neugierig. | 26 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
-| *Epinephelus lanceolatus* | Der Riesenzackenbarsch ist das Wahrzeichen des Cod Hole und der größte Barsch der Riffe. | 372 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
-| *Carcharhinus amblyrhynchos* | Graue Riffhaie patrouillieren in Gruppen an den Steilwänden von Osprey Reef im Korallenmeer. | 141 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
-| *Caretta caretta* | Die Unechte Karettschildkröte nistet bei Mon Repos, dem wichtigsten Nistplatz im Südpazifik. | 192 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
+| *Epinephelus lanceolatus* | Der Riesenzackenbarsch ist das Wahrzeichen des Cod Hole und der größte Barsch der Riffe. | 371 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
+| *Carcharhinus amblyrhynchos* | Graue Riffhaie patrouillieren in Gruppen an den Steilwänden von Osprey Reef im Korallenmeer. | 140 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
+| *Caretta caretta* | Die Unechte Karettschildkröte nistet bei Mon Repos, dem wichtigsten Nistplatz im Südpazifik. | 191 | Reihenfolge-Quelle, OBIS, Verbreitung | Level 1 |
 | *Dugong dugon* | Der Dugong weidet in den Seegraswiesen innerhalb des Riffs; an Australiens Küsten lebt der größte Teil des Weltbestands. | – | Verbreitung | Level 1 |
 | *Balaenoptera acutorostrata* | Der Zwerg-Zwergwal kommt im Winter an die Ribbon Reefs und schwimmt dort mit Schnorchlern. | – | Verbreitung | Level 1 |
 
 ## Prüfung
 
-- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 154/157 (98 %)
+- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 153/156 (98 %)
 - Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
-- Arten ohne Volksnamen `de` in der Referenz-DB: 83/157 (53 %)
-- Arten ohne Volksnamen `en` in der Referenz-DB: 0/157 (0 %)
-- Familien ohne Volksnamen `de`: 8/41 (20 %): *Aetobatidae*, *Balaenopteridae*, *Cheloniidae*, *Dugongidae*, *Epinephelidae*, *Liopropomatidae*, *Mobulidae*, *Octopodidae*
-- Familien ohne Volksnamen `en`: 0/41 (0 %)
+- Arten ohne Volksnamen `de` in der Referenz-DB: 82/156 (53 %)
+- Arten ohne Volksnamen `en` in der Referenz-DB: 0/156 (0 %)
+- Familien ohne Volksnamen `de`: 8/40 (20 %): *Aetobatidae*, *Balaenopteridae*, *Cheloniidae*, *Dugongidae*, *Epinephelidae*, *Liopropomatidae*, *Mobulidae*, *Octopodidae*
+- Familien ohne Volksnamen `en`: 0/40 (0 %)
 
 Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
 
@@ -157,22 +158,22 @@ Spalten: Rang unter den Kandidaten, Zählung der Reihenfolge-Quelle (iNat), OBIS
 | 26 | *Cheilinus undulatus* (Highlight; 404 Beobachter) | 900 | 517 | native ×2 | Meer |
 | 27 | *Chaetodon vagabundus* (271 Beobachter) | 896 | 1768 | native ×3 | Meer |
 | 28 | *Gomphosus varius* (308 Beobachter) | 864 | 2628 | native ×3 | Meer |
-| 30 | *Lutjanus carponotatus* (324 Beobachter) | 835 | 2339 | native ×1 | Meer |
-| 31 | *Chaetodon auriga* (316 Beobachter) | 824 | 1286 | native ×3 | Meer |
-| 32 | *Naso unicornis* (278 Beobachter) | 797 | 2785 | native ×3 | Meer |
-| 33 | *Acanthurus lineatus* (348 Beobachter) | 781 | 1604 | native ×2 | Meer |
-| 34 | *Chaetodon melannotus* (287 Beobachter) | 771 | 1872 | native ×2 | Meer |
-| 35 | *Abudefduf bengalensis* (274 Beobachter) | 770 | 98 | native ×1 | Meer |
-| 36 | *Dascyllus aruanus* (299 Beobachter) | 766 | 476 | native ×3 | Meer |
-| 37 | *Chaetodon plebeius* (267 Beobachter) | 751 | 1982 | native ×3 | Meer |
-| 38 | *Balistoides viridescens* (337 Beobachter) | 745 | 77 | native ×2 | Meer |
-| 39 | *Pastinachus ater* (373 Beobachter) | 744 | 31 | native ×1 | Brack/Meer |
-| 40 | *Canthigaster valentini* (183 Beobachter) | 736 | 493 | native ×3 | Meer |
-| 41 | *Plectorhinchus chaetodonoides* (313 Beobachter) | 728 | 62 | native ×3 | Brack/Meer |
-| 134 | *Mobula alfredi* (Highlight; 147 Beobachter) | 361 | 5439 | native ×1 | Süß/Meer |
-| 372 | *Epinephelus lanceolatus* (Highlight; 70 Beobachter) | 96 | 23 | native ×3 | Brack/Meer |
-| 141 | *Carcharhinus amblyrhynchos* (Highlight; 99 Beobachter) | 328 | 120188 | native ×3 | Meer |
-| 192 | *Caretta caretta* (Highlight; 145 Beobachter) | 247 | 425 | native ×2 | Meer |
+| 29 | *Lutjanus carponotatus* (324 Beobachter) | 835 | 2339 | native ×1 | Meer |
+| 30 | *Chaetodon auriga* (316 Beobachter) | 824 | 1286 | native ×3 | Meer |
+| 31 | *Naso unicornis* (278 Beobachter) | 797 | 2785 | native ×3 | Meer |
+| 32 | *Acanthurus lineatus* (348 Beobachter) | 781 | 1604 | native ×2 | Meer |
+| 33 | *Chaetodon melannotus* (287 Beobachter) | 771 | 1872 | native ×2 | Meer |
+| 34 | *Abudefduf bengalensis* (274 Beobachter) | 770 | 98 | native ×1 | Meer |
+| 35 | *Dascyllus aruanus* (299 Beobachter) | 766 | 476 | native ×3 | Meer |
+| 36 | *Chaetodon plebeius* (267 Beobachter) | 751 | 1982 | native ×3 | Meer |
+| 37 | *Balistoides viridescens* (337 Beobachter) | 745 | 77 | native ×2 | Meer |
+| 38 | *Pastinachus ater* (373 Beobachter) | 744 | 31 | native ×1 | Brack/Meer |
+| 39 | *Canthigaster valentini* (183 Beobachter) | 736 | 493 | native ×3 | Meer |
+| 40 | *Plectorhinchus chaetodonoides* (313 Beobachter) | 728 | 62 | native ×3 | Brack/Meer |
+| 133 | *Mobula alfredi* (Highlight; 147 Beobachter) | 361 | 5439 | native ×1 | Süß/Meer |
+| 371 | *Epinephelus lanceolatus* (Highlight; 70 Beobachter) | 96 | 23 | native ×3 | Brack/Meer |
+| 140 | *Carcharhinus amblyrhynchos* (Highlight; 99 Beobachter) | 328 | 120188 | native ×3 | Meer |
+| 191 | *Caretta caretta* (Highlight; 145 Beobachter) | 247 | 425 | native ×2 | Meer |
 | – | *Dugong dugon* (Highlight) | – | – | native ×3 | Meer |
 | – | *Balaenoptera acutorostrata* (Highlight) | – | – | native ×3 | Brack/Meer |
 
@@ -180,122 +181,121 @@ Spalten: Rang unter den Kandidaten, Zählung der Reihenfolge-Quelle (iNat), OBIS
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser |
 |---|---|---|---|---|---|
-| 42 | *Arothron hispidus* (149 Beobachter) | 702 | 199 | native ×3 | Brack/Meer |
-| 43 | *Ostracion cubicum* (237 Beobachter) | 693 | 97 | native ×3 | Meer |
-| 44 | *Caesio cuning* (340 Beobachter) | 679 | 670 | native ×3 | Meer |
-| 45 | *Chaetodon rainfordi* (278 Beobachter) | 674 | 2903 | native ×1 | Meer |
-| 46 | *Siganus corallinus* (305 Beobachter) | 671 | 2347 | native ×2 | Meer |
-| 47 | *Ctenochaetus striatus* (219 Beobachter) | 669 | 942 | native ×3 | Meer |
-| 48 | *Chromis viridis* (243 Beobachter) | 666 | 311 | native ×3 | Meer |
-| 49 | *Chaetodon baronessa* (268 Beobachter) | 656 | 1921 | native ×3 | Meer |
-| 50 | *Octopus cyanea* (193 Beobachter) | 645 | 86 | native ×3 | Meer |
-| 51 | *Cheilinus chlorourus* (185 Beobachter) | 640 | 499 | native ×2 | Meer |
-| 52 | *Chaetodon trifascialis* (217 Beobachter) | 636 | 1641 | native ×3 | Meer |
-| 53 | *Rhinecanthus aculeatus* (278 Beobachter) | 634 | 264 | native ×2 | Meer |
-| 54 | *Siganus vulpinus* (274 Beobachter) | 632 | 1635 | native ×2 | Meer |
-| 55 | *Chaetodon citrinellus* (209 Beobachter) | 625 | 2033 | native ×3 | Meer |
-| 56 | *Epinephelus merra* (202 Beobachter) | 620 | 787 | native ×3 | Meer |
-| 57 | *Lutjanus bohar* (316 Beobachter) | 617 | 1227 | native ×3 | Süß/Brack/Meer |
-| 58 | *Carcharhinus melanopterus* (361 Beobachter) | 614 | 166924 | native ×3 | Brack/Meer |
-| 59 | *Gymnothorax javanicus* (210 Beobachter) | 612 | 61 | native ×2 | Meer |
-| 60 | *Epibulus insidiator* (271 Beobachter) | 604 | 2770 | native ×3 | Meer |
-| 61 | *Neotrygon trigonoides* (218 Beobachter) | 602 | 6 | native ×2 | Meer |
-| 62 | *Neoglyphidodon nigroris* (108 Beobachter) | 601 | 1645 | native ×3 | Meer |
-| 63 | *Plectorhinchus lineatus* (220 Beobachter) | 601 | 53 | native ×3 | Meer |
-| 64 | *Chaetodon lineolatus* (250 Beobachter) | 600 | 1118 | native ×2 | Meer |
-| 65 | *Arothron nigropunctatus* (293 Beobachter) | 599 | 134 | native ×3 | Meer |
-| 66 | *Platax teira* (245 Beobachter) | 596 | 110 | native ×2 | Meer |
-| 67 | *Pterois volitans* (230 Beobachter) | 592 | 99 | native ×3 | Meer |
-| 68 | *Taeniura lymma* (339 Beobachter) | 588 | 112 | native ×3 | Meer |
-| 69 | *Eretmochelys imbricata* (269 Beobachter) | 587 | 913 | native ×3 | Brack/Meer |
-| 70 | *Fistularia commersonii* (246 Beobachter) | 572 | 160 | native ×3 | Meer |
-| 71 | *Aetobatus ocellatus* (242 Beobachter) | 571 | 10 | native ×3 | Brack/Meer |
-| 72 | *Neoglyphidodon melas* (191 Beobachter) | 568 | 1441 | native ×3 | Meer |
-| 73 | *Amblygobius phalaena* (130 Beobachter) | 567 | 440 | native ×3 | Meer |
-| 74 | *Hemiscyllium ocellatum* (323 Beobachter) | 566 | 133 | native ×1 | Meer |
-| 75 | *Aulostomus chinensis* (257 Beobachter) | 562 | 79 | native ×3 | Meer |
-| 76 | *Scarus ghobban* (207 Beobachter) | 558 | 1202 | native ×2 | Brack/Meer |
-| 77 | *Stegastes lacrymatus* (134 Beobachter) | 556 | 2477 | native ×3 | Meer |
-| 78 | *Cetoscarus ocellatus* (255 Beobachter) | 554 | 1181 | native ×3 | Meer |
-| 79 | *Epinephelus quoyanus* (286 Beobachter) | 547 | 220 | native ×1, questionable ×1 | Meer |
-| 80 | *Heniochus acuminatus* (130 Beobachter) | 544 | 264 | native ×3 | Brack/Meer |
-| 81 | *Thalassoma nigrofasciatum* (195 Beobachter) | 543 | 18 | native ×2 | Meer |
-| 82 | *Dascyllus reticulatus* (206 Beobachter) | 525 | 1196 | native ×3 | Meer |
-| 83 | *Salarias alboguttatus* (63 Beobachter) | 516 | 25 | native ×2 | Meer |
-| 84 | *Chromileptes altivelis* (206 Beobachter) | 504 | 251 | native ×2, questionable ×1 | Meer |
-| 85 | *Parupeneus barberinus* (196 Beobachter) | 497 | 380 | native ×3 | Meer |
-| 86 | *Pomacentrus amboinensis* (89 Beobachter) | 494 | 2191 | native ×3 | Meer |
-| 87 | *Chaetodon ephippium* (200 Beobachter) | 487 | 852 | native ×3 | Meer |
-| 88 | *Salarias fasciatus* (97 Beobachter) | 485 | 250 | native ×2 | Brack/Meer |
-| 89 | *Chromis atripectoralis* (224 Beobachter) | 482 | 1839 | native ×2 | Meer |
-| 90 | *Stegastes nigricans* (109 Beobachter) | 475 | 386 | native ×3 | Meer |
-| 91 | *Zebrasoma scopas* (200 Beobachter) | 475 | 2809 | native ×2 | Meer |
-| 92 | *Lutjanus fulviflamma* (185 Beobachter) | 473 | 1197 | native ×3 | Brack/Meer |
-| 93 | *Paracirrhites forsteri* (185 Beobachter) | 467 | 168 | native ×3 | Meer |
-| 94 | *Siganus lineatus* (214 Beobachter) | 465 | 393 | native ×3 | Meer |
-| 95 | *Cephalopholis cyanostigma* (194 Beobachter) | 462 | 957 | native ×1 | Meer |
-| 96 | *Scarus oviceps* (226 Beobachter) | 458 | 1016 | native ×2 | Meer |
-| 97 | *Diodon hystrix* (84 Beobachter) | 457 | 76 | native ×2 | Meer |
-| 98 | *Amphiprion perideraion* (241 Beobachter) | 456 | 143 | native ×3 | Brack/Meer |
-| 99 | *Chelmon rostratus* (195 Beobachter) | 455 | 1324 | native ×1 | Brack/Meer |
-| 100 | *Chaetodon flavirostris* (153 Beobachter) | 453 | 951 | native ×2 | Brack/Meer |
-| 101 | *Chaetodon unimaculatus* (235 Beobachter) | 450 | 772 | native ×3 | Meer |
+| 41 | *Arothron hispidus* (149 Beobachter) | 702 | 199 | native ×3 | Brack/Meer |
+| 42 | *Ostracion cubicum* (237 Beobachter) | 693 | 97 | native ×3 | Meer |
+| 43 | *Caesio cuning* (340 Beobachter) | 679 | 670 | native ×3 | Meer |
+| 44 | *Chaetodon rainfordi* (278 Beobachter) | 674 | 2903 | native ×1 | Meer |
+| 45 | *Siganus corallinus* (305 Beobachter) | 671 | 2347 | native ×2 | Meer |
+| 46 | *Ctenochaetus striatus* (219 Beobachter) | 669 | 942 | native ×3 | Meer |
+| 47 | *Chromis viridis* (243 Beobachter) | 666 | 311 | native ×3 | Meer |
+| 48 | *Chaetodon baronessa* (268 Beobachter) | 656 | 1921 | native ×3 | Meer |
+| 49 | *Octopus cyanea* (193 Beobachter) | 645 | 86 | native ×3 | Meer |
+| 50 | *Cheilinus chlorourus* (185 Beobachter) | 640 | 499 | native ×2 | Meer |
+| 51 | *Chaetodon trifascialis* (217 Beobachter) | 636 | 1641 | native ×3 | Meer |
+| 52 | *Rhinecanthus aculeatus* (278 Beobachter) | 634 | 264 | native ×2 | Meer |
+| 53 | *Siganus vulpinus* (274 Beobachter) | 632 | 1635 | native ×2 | Meer |
+| 54 | *Chaetodon citrinellus* (209 Beobachter) | 625 | 2033 | native ×3 | Meer |
+| 55 | *Epinephelus merra* (202 Beobachter) | 620 | 787 | native ×3 | Meer |
+| 56 | *Lutjanus bohar* (316 Beobachter) | 617 | 1227 | native ×3 | Süß/Brack/Meer |
+| 57 | *Carcharhinus melanopterus* (361 Beobachter) | 614 | 166924 | native ×3 | Brack/Meer |
+| 58 | *Gymnothorax javanicus* (210 Beobachter) | 612 | 61 | native ×2 | Meer |
+| 59 | *Epibulus insidiator* (271 Beobachter) | 604 | 2770 | native ×3 | Meer |
+| 60 | *Neotrygon trigonoides* (218 Beobachter) | 602 | 6 | native ×2 | Meer |
+| 61 | *Neoglyphidodon nigroris* (108 Beobachter) | 601 | 1645 | native ×3 | Meer |
+| 62 | *Plectorhinchus lineatus* (220 Beobachter) | 601 | 53 | native ×3 | Meer |
+| 63 | *Chaetodon lineolatus* (250 Beobachter) | 600 | 1118 | native ×2 | Meer |
+| 64 | *Arothron nigropunctatus* (293 Beobachter) | 599 | 134 | native ×3 | Meer |
+| 65 | *Platax teira* (245 Beobachter) | 596 | 110 | native ×2 | Meer |
+| 66 | *Pterois volitans* (230 Beobachter) | 592 | 99 | native ×3 | Meer |
+| 67 | *Taeniura lymma* (339 Beobachter) | 588 | 112 | native ×3 | Meer |
+| 68 | *Eretmochelys imbricata* (269 Beobachter) | 587 | 913 | native ×3 | Brack/Meer |
+| 69 | *Fistularia commersonii* (246 Beobachter) | 572 | 160 | native ×3 | Meer |
+| 70 | *Aetobatus ocellatus* (242 Beobachter) | 571 | 10 | native ×3 | Brack/Meer |
+| 71 | *Neoglyphidodon melas* (191 Beobachter) | 568 | 1441 | native ×3 | Meer |
+| 72 | *Amblygobius phalaena* (130 Beobachter) | 567 | 440 | native ×3 | Meer |
+| 73 | *Hemiscyllium ocellatum* (323 Beobachter) | 566 | 133 | native ×1 | Meer |
+| 74 | *Aulostomus chinensis* (257 Beobachter) | 562 | 79 | native ×3 | Meer |
+| 75 | *Scarus ghobban* (207 Beobachter) | 558 | 1202 | native ×2 | Brack/Meer |
+| 76 | *Stegastes lacrymatus* (134 Beobachter) | 556 | 2477 | native ×3 | Meer |
+| 77 | *Cetoscarus ocellatus* (255 Beobachter) | 554 | 1181 | native ×3 | Meer |
+| 78 | *Epinephelus quoyanus* (286 Beobachter) | 547 | 220 | native ×1, questionable ×1 | Meer |
+| 79 | *Heniochus acuminatus* (130 Beobachter) | 544 | 264 | native ×3 | Brack/Meer |
+| 80 | *Thalassoma nigrofasciatum* (195 Beobachter) | 543 | 18 | native ×2 | Meer |
+| 81 | *Dascyllus reticulatus* (206 Beobachter) | 525 | 1196 | native ×3 | Meer |
+| 82 | *Salarias alboguttatus* (63 Beobachter) | 516 | 25 | native ×2 | Meer |
+| 83 | *Chromileptes altivelis* (206 Beobachter) | 504 | 251 | native ×2, questionable ×1 | Meer |
+| 84 | *Parupeneus barberinus* (196 Beobachter) | 497 | 380 | native ×3 | Meer |
+| 85 | *Pomacentrus amboinensis* (89 Beobachter) | 494 | 2191 | native ×3 | Meer |
+| 86 | *Chaetodon ephippium* (200 Beobachter) | 487 | 852 | native ×3 | Meer |
+| 87 | *Salarias fasciatus* (97 Beobachter) | 485 | 250 | native ×2 | Brack/Meer |
+| 88 | *Chromis atripectoralis* (224 Beobachter) | 482 | 1839 | native ×2 | Meer |
+| 89 | *Stegastes nigricans* (109 Beobachter) | 475 | 386 | native ×3 | Meer |
+| 90 | *Zebrasoma scopas* (200 Beobachter) | 475 | 2809 | native ×2 | Meer |
+| 91 | *Lutjanus fulviflamma* (185 Beobachter) | 473 | 1197 | native ×3 | Brack/Meer |
+| 92 | *Paracirrhites forsteri* (185 Beobachter) | 467 | 168 | native ×3 | Meer |
+| 93 | *Siganus lineatus* (214 Beobachter) | 465 | 393 | native ×3 | Meer |
+| 94 | *Cephalopholis cyanostigma* (194 Beobachter) | 462 | 957 | native ×1 | Meer |
+| 95 | *Scarus oviceps* (226 Beobachter) | 458 | 1016 | native ×2 | Meer |
+| 96 | *Diodon hystrix* (84 Beobachter) | 457 | 76 | native ×2 | Meer |
+| 97 | *Amphiprion perideraion* (241 Beobachter) | 456 | 143 | native ×3 | Brack/Meer |
+| 98 | *Chelmon rostratus* (195 Beobachter) | 455 | 1324 | native ×1 | Brack/Meer |
+| 99 | *Chaetodon flavirostris* (153 Beobachter) | 453 | 951 | native ×2 | Brack/Meer |
+| 100 | *Chaetodon unimaculatus* (235 Beobachter) | 450 | 772 | native ×3 | Meer |
 
-### Level 3 (51)
+### Level 3 (50)
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser |
 |---|---|---|---|---|---|
-| 102 | *Chaetodon ulietensis* | 448 | 556 | native ×3 | Meer |
-| 103 | *Dischistodus melanotus* | 436 | 593 | native ×3 | Meer |
-| 104 | *Scarus altipinnis* | 433 | 1891 | native ×3 | Meer |
-| 105 | *Halichoeres trimaculatus* | 432 | 320 | native ×2 | Meer |
-| 106 | *Concholabrus fasciatus* | 430 | 2263 | native ×3 | Meer |
-| 107 | *Centropyge bicolor* | 429 | 271 | native ×3 | Meer |
-| 108 | *Acanthurus xanthopterus* | 426 | 396 | native ×3 | Meer |
-| 109 | *Abudefduf vaigiensis* | 425 | 58 | native ×3 | Meer |
-| 110 | *Caranx ignobilis* | 425 | 4721 | native ×3 | Brack/Meer |
-| 111 | *Halichoeres hortulanus* | 422 | 2107 | native ×3 | Meer |
-| 112 | *Choerodon graphicus* | 418 | 66 | native ×2 | Meer |
-| 113 | *Balistapus undulatus* | 416 | 406 | native ×3 | Meer |
-| 114 | *Heniochus chrysostomus* | 413 | 181 | native ×3 | Meer |
-| 115 | *Plectropomus laevis* | 409 | 3653 | native ×3 | Meer |
-| 116 | *Plectropomus maculatus* | 408 | 7334 | native ×1 | Meer |
-| 117 | *Parapercis queenslandica* | 407 | 112 | native ×2 | Meer |
-| 118 | *Sufflamen chrysopterum* | 406 | 356 | native ×3 | Meer |
-| 119 | *Dendrochirus zebra* | 395 | 106 | native ×3 | Meer |
-| 120 | *Scarus schlegeli* | 393 | 2497 | native ×3 | Meer |
-| 121 | *Chrysiptera taupou* | 392 | 62 | native ×3 | Meer |
-| 122 | *Cymbacephalus beauforti* | 391 | – | native ×1 | Meer |
-| 123 | *Naso lituratus* | 390 | 1291 | native ×2 | Meer |
-| 124 | *Priacanthus hamrur* | 390 | 71 | native ×3 | Meer |
-| 125 | *Parupeneus multifasciatus* | 388 | 642 | native ×3 | Meer |
-| 126 | *Caesio caerulaurea* | 386 | 231 | native ×3 | Meer |
-| 127 | *Chaetodon speculum* | 386 | 498 | native ×3 | Meer |
-| 128 | *Monotaxis grandoculis* | 386 | 1498 | native ×3 | Meer |
-| 129 | *Plectorhinchus gibbosus* | 377 | 115 | native ×3 | Süß/Brack/Meer |
-| 130 | *Monotaxis heterodon* | 376 | 30 | native ×1 | Meer |
-| 131 | *Acanthurus triostegus* | 366 | 751 | native ×3 | Meer |
-| 132 | *Chrysiptera rollandi* | 364 | 2141 | native ×3 | Meer |
-| 133 | *Lethrinus nebulosus* | 362 | 9945 | native ×3 | Brack/Meer |
-| 135 | *Chaetodon bennetti* | 357 | 83 | native ×2 | Meer |
-| 136 | *Chaetodon rafflesii* | 355 | 399 | native ×3 | Brack/Meer |
-| 137 | *Oxymonacanthus longirostris* | 349 | 158 | native ×2 | Meer |
-| 138 | *Parapercis australis* | 346 | 157 | native ×2 | Meer |
-| 139 | *Caranx melampygus* | 331 | 130 | native ×3 | Brack/Meer |
-| 140 | *Arothron manilensis* | 330 | 237 | native ×3 | Brack/Meer |
-| 142 | *Meiacanthus atrodorsalis* | 326 | 195 | native ×3 | Meer |
-| 143 | *Choerodon fasciatus* | 324 | 2421 | native ×3 | Meer |
-| 144 | *Naso brevirostris* | 324 | 198 | native ×1 | Meer |
-| 145 | *Thalassoma lutescens* | 323 | 280 | native ×2 | Meer |
-| 146 | *Lethrinus harak* | 322 | 200 | native ×3 | Brack/Meer |
-| 147 | *Pomacanthus semicirculatus* | 320 | 141 | native ×3 | Meer |
-| 148 | *Coris batuensis* | 318 | 313 | native ×2 | Meer |
-| 149 | *Cirripectes chelomatus* | 313 | 100 | native ×3 | Meer |
-| 150 | *Anampses neoguinaicus* | 312 | 185 | native ×3 | Meer |
-| 151 | *Diploprion bifasciatus* | 312 | 268 | native ×3 | Meer |
-| 152 | *Scarus niger* | 301 | 3652 | native ×3 | Meer |
-| 153 | *Diagramma labiosum* | 300 | – | – | Brack/Meer |
-| 29 | *Hippocampus kuda* (von Hand auf Level 3) | 842 | 40 | native ×2 | Brack/Meer |
+| 101 | *Chaetodon ulietensis* | 448 | 556 | native ×3 | Meer |
+| 102 | *Dischistodus melanotus* | 436 | 593 | native ×3 | Meer |
+| 103 | *Scarus altipinnis* | 433 | 1891 | native ×3 | Meer |
+| 104 | *Halichoeres trimaculatus* | 432 | 320 | native ×2 | Meer |
+| 105 | *Concholabrus fasciatus* | 430 | 2263 | native ×3 | Meer |
+| 106 | *Centropyge bicolor* | 429 | 271 | native ×3 | Meer |
+| 107 | *Acanthurus xanthopterus* | 426 | 396 | native ×3 | Meer |
+| 108 | *Abudefduf vaigiensis* | 425 | 58 | native ×3 | Meer |
+| 109 | *Caranx ignobilis* | 425 | 4721 | native ×3 | Brack/Meer |
+| 110 | *Halichoeres hortulanus* | 422 | 2107 | native ×3 | Meer |
+| 111 | *Choerodon graphicus* | 418 | 66 | native ×2 | Meer |
+| 112 | *Balistapus undulatus* | 416 | 406 | native ×3 | Meer |
+| 113 | *Heniochus chrysostomus* | 413 | 181 | native ×3 | Meer |
+| 114 | *Plectropomus laevis* | 409 | 3653 | native ×3 | Meer |
+| 115 | *Plectropomus maculatus* | 408 | 7334 | native ×1 | Meer |
+| 116 | *Parapercis queenslandica* | 407 | 112 | native ×2 | Meer |
+| 117 | *Sufflamen chrysopterum* | 406 | 356 | native ×3 | Meer |
+| 118 | *Dendrochirus zebra* | 395 | 106 | native ×3 | Meer |
+| 119 | *Scarus schlegeli* | 393 | 2497 | native ×3 | Meer |
+| 120 | *Chrysiptera taupou* | 392 | 62 | native ×3 | Meer |
+| 121 | *Cymbacephalus beauforti* | 391 | – | native ×1 | Meer |
+| 122 | *Naso lituratus* | 390 | 1291 | native ×2 | Meer |
+| 123 | *Priacanthus hamrur* | 390 | 71 | native ×3 | Meer |
+| 124 | *Parupeneus multifasciatus* | 388 | 642 | native ×3 | Meer |
+| 125 | *Caesio caerulaurea* | 386 | 231 | native ×3 | Meer |
+| 126 | *Chaetodon speculum* | 386 | 498 | native ×3 | Meer |
+| 127 | *Monotaxis grandoculis* | 386 | 1498 | native ×3 | Meer |
+| 128 | *Plectorhinchus gibbosus* | 377 | 115 | native ×3 | Süß/Brack/Meer |
+| 129 | *Monotaxis heterodon* | 376 | 30 | native ×1 | Meer |
+| 130 | *Acanthurus triostegus* | 366 | 751 | native ×3 | Meer |
+| 131 | *Chrysiptera rollandi* | 364 | 2141 | native ×3 | Meer |
+| 132 | *Lethrinus nebulosus* | 362 | 9945 | native ×3 | Brack/Meer |
+| 134 | *Chaetodon bennetti* | 357 | 83 | native ×2 | Meer |
+| 135 | *Chaetodon rafflesii* | 355 | 399 | native ×3 | Brack/Meer |
+| 136 | *Oxymonacanthus longirostris* | 349 | 158 | native ×2 | Meer |
+| 137 | *Parapercis australis* | 346 | 157 | native ×2 | Meer |
+| 138 | *Caranx melampygus* | 331 | 130 | native ×3 | Brack/Meer |
+| 139 | *Arothron manilensis* | 330 | 237 | native ×3 | Brack/Meer |
+| 141 | *Meiacanthus atrodorsalis* | 326 | 195 | native ×3 | Meer |
+| 142 | *Choerodon fasciatus* | 324 | 2421 | native ×3 | Meer |
+| 143 | *Naso brevirostris* | 324 | 198 | native ×1 | Meer |
+| 144 | *Thalassoma lutescens* | 323 | 280 | native ×2 | Meer |
+| 145 | *Lethrinus harak* | 322 | 200 | native ×3 | Brack/Meer |
+| 146 | *Pomacanthus semicirculatus* | 320 | 141 | native ×3 | Meer |
+| 147 | *Coris batuensis* | 318 | 313 | native ×2 | Meer |
+| 148 | *Cirripectes chelomatus* | 313 | 100 | native ×3 | Meer |
+| 149 | *Anampses neoguinaicus* | 312 | 185 | native ×3 | Meer |
+| 150 | *Diploprion bifasciatus* | 312 | 268 | native ×3 | Meer |
+| 151 | *Scarus niger* | 301 | 3652 | native ×3 | Meer |
+| 152 | *Diagramma labiosum* | 300 | – | – | Brack/Meer |
 
 ## Grenzfälle
 
@@ -305,94 +305,95 @@ Je 10 Arten vor und nach jeder Level-Grenze, in der Reihenfolge, in der die Leve
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Level |
 |---|---|---|---|---|---|---|
-| 32 | *Naso unicornis* (278 Beobachter) | 797 | 2785 | native ×3 | Meer | 1 |
-| 33 | *Acanthurus lineatus* (348 Beobachter) | 781 | 1604 | native ×2 | Meer | 1 |
-| 34 | *Chaetodon melannotus* (287 Beobachter) | 771 | 1872 | native ×2 | Meer | 1 |
-| 35 | *Abudefduf bengalensis* (274 Beobachter) | 770 | 98 | native ×1 | Meer | 1 |
-| 36 | *Dascyllus aruanus* (299 Beobachter) | 766 | 476 | native ×3 | Meer | 1 |
-| 37 | *Chaetodon plebeius* (267 Beobachter) | 751 | 1982 | native ×3 | Meer | 1 |
-| 38 | *Balistoides viridescens* (337 Beobachter) | 745 | 77 | native ×2 | Meer | 1 |
-| 39 | *Pastinachus ater* (373 Beobachter) | 744 | 31 | native ×1 | Brack/Meer | 1 |
-| 40 | *Canthigaster valentini* (183 Beobachter) | 736 | 493 | native ×3 | Meer | 1 |
-| 41 | *Plectorhinchus chaetodonoides* (313 Beobachter) | 728 | 62 | native ×3 | Brack/Meer | 1 |
+| 31 | *Naso unicornis* (278 Beobachter) | 797 | 2785 | native ×3 | Meer | 1 |
+| 32 | *Acanthurus lineatus* (348 Beobachter) | 781 | 1604 | native ×2 | Meer | 1 |
+| 33 | *Chaetodon melannotus* (287 Beobachter) | 771 | 1872 | native ×2 | Meer | 1 |
+| 34 | *Abudefduf bengalensis* (274 Beobachter) | 770 | 98 | native ×1 | Meer | 1 |
+| 35 | *Dascyllus aruanus* (299 Beobachter) | 766 | 476 | native ×3 | Meer | 1 |
+| 36 | *Chaetodon plebeius* (267 Beobachter) | 751 | 1982 | native ×3 | Meer | 1 |
+| 37 | *Balistoides viridescens* (337 Beobachter) | 745 | 77 | native ×2 | Meer | 1 |
+| 38 | *Pastinachus ater* (373 Beobachter) | 744 | 31 | native ×1 | Brack/Meer | 1 |
+| 39 | *Canthigaster valentini* (183 Beobachter) | 736 | 493 | native ×3 | Meer | 1 |
+| 40 | *Plectorhinchus chaetodonoides* (313 Beobachter) | 728 | 62 | native ×3 | Brack/Meer | 1 |
 | | **Grenze** | | | | | |
-| 42 | *Arothron hispidus* (149 Beobachter) | 702 | 199 | native ×3 | Brack/Meer | 2 |
-| 43 | *Ostracion cubicum* (237 Beobachter) | 693 | 97 | native ×3 | Meer | 2 |
-| 44 | *Caesio cuning* (340 Beobachter) | 679 | 670 | native ×3 | Meer | 2 |
-| 45 | *Chaetodon rainfordi* (278 Beobachter) | 674 | 2903 | native ×1 | Meer | 2 |
-| 46 | *Siganus corallinus* (305 Beobachter) | 671 | 2347 | native ×2 | Meer | 2 |
-| 47 | *Ctenochaetus striatus* (219 Beobachter) | 669 | 942 | native ×3 | Meer | 2 |
-| 48 | *Chromis viridis* (243 Beobachter) | 666 | 311 | native ×3 | Meer | 2 |
-| 49 | *Chaetodon baronessa* (268 Beobachter) | 656 | 1921 | native ×3 | Meer | 2 |
-| 50 | *Octopus cyanea* (193 Beobachter) | 645 | 86 | native ×3 | Meer | 2 |
-| 51 | *Cheilinus chlorourus* (185 Beobachter) | 640 | 499 | native ×2 | Meer | 2 |
+| 41 | *Arothron hispidus* (149 Beobachter) | 702 | 199 | native ×3 | Brack/Meer | 2 |
+| 42 | *Ostracion cubicum* (237 Beobachter) | 693 | 97 | native ×3 | Meer | 2 |
+| 43 | *Caesio cuning* (340 Beobachter) | 679 | 670 | native ×3 | Meer | 2 |
+| 44 | *Chaetodon rainfordi* (278 Beobachter) | 674 | 2903 | native ×1 | Meer | 2 |
+| 45 | *Siganus corallinus* (305 Beobachter) | 671 | 2347 | native ×2 | Meer | 2 |
+| 46 | *Ctenochaetus striatus* (219 Beobachter) | 669 | 942 | native ×3 | Meer | 2 |
+| 47 | *Chromis viridis* (243 Beobachter) | 666 | 311 | native ×3 | Meer | 2 |
+| 48 | *Chaetodon baronessa* (268 Beobachter) | 656 | 1921 | native ×3 | Meer | 2 |
+| 49 | *Octopus cyanea* (193 Beobachter) | 645 | 86 | native ×3 | Meer | 2 |
+| 50 | *Cheilinus chlorourus* (185 Beobachter) | 640 | 499 | native ×2 | Meer | 2 |
 
 ### Level 2/3
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Level |
 |---|---|---|---|---|---|---|
-| 92 | *Lutjanus fulviflamma* (185 Beobachter) | 473 | 1197 | native ×3 | Brack/Meer | 2 |
-| 93 | *Paracirrhites forsteri* (185 Beobachter) | 467 | 168 | native ×3 | Meer | 2 |
-| 94 | *Siganus lineatus* (214 Beobachter) | 465 | 393 | native ×3 | Meer | 2 |
-| 95 | *Cephalopholis cyanostigma* (194 Beobachter) | 462 | 957 | native ×1 | Meer | 2 |
-| 96 | *Scarus oviceps* (226 Beobachter) | 458 | 1016 | native ×2 | Meer | 2 |
-| 97 | *Diodon hystrix* (84 Beobachter) | 457 | 76 | native ×2 | Meer | 2 |
-| 98 | *Amphiprion perideraion* (241 Beobachter) | 456 | 143 | native ×3 | Brack/Meer | 2 |
-| 99 | *Chelmon rostratus* (195 Beobachter) | 455 | 1324 | native ×1 | Brack/Meer | 2 |
-| 100 | *Chaetodon flavirostris* (153 Beobachter) | 453 | 951 | native ×2 | Brack/Meer | 2 |
-| 101 | *Chaetodon unimaculatus* (235 Beobachter) | 450 | 772 | native ×3 | Meer | 2 |
+| 91 | *Lutjanus fulviflamma* (185 Beobachter) | 473 | 1197 | native ×3 | Brack/Meer | 2 |
+| 92 | *Paracirrhites forsteri* (185 Beobachter) | 467 | 168 | native ×3 | Meer | 2 |
+| 93 | *Siganus lineatus* (214 Beobachter) | 465 | 393 | native ×3 | Meer | 2 |
+| 94 | *Cephalopholis cyanostigma* (194 Beobachter) | 462 | 957 | native ×1 | Meer | 2 |
+| 95 | *Scarus oviceps* (226 Beobachter) | 458 | 1016 | native ×2 | Meer | 2 |
+| 96 | *Diodon hystrix* (84 Beobachter) | 457 | 76 | native ×2 | Meer | 2 |
+| 97 | *Amphiprion perideraion* (241 Beobachter) | 456 | 143 | native ×3 | Brack/Meer | 2 |
+| 98 | *Chelmon rostratus* (195 Beobachter) | 455 | 1324 | native ×1 | Brack/Meer | 2 |
+| 99 | *Chaetodon flavirostris* (153 Beobachter) | 453 | 951 | native ×2 | Brack/Meer | 2 |
+| 100 | *Chaetodon unimaculatus* (235 Beobachter) | 450 | 772 | native ×3 | Meer | 2 |
 | | **Grenze** | | | | | |
-| 102 | *Chaetodon ulietensis* | 448 | 556 | native ×3 | Meer | 3 |
-| 103 | *Dischistodus melanotus* | 436 | 593 | native ×3 | Meer | 3 |
-| 104 | *Scarus altipinnis* | 433 | 1891 | native ×3 | Meer | 3 |
-| 105 | *Halichoeres trimaculatus* | 432 | 320 | native ×2 | Meer | 3 |
-| 106 | *Concholabrus fasciatus* | 430 | 2263 | native ×3 | Meer | 3 |
-| 107 | *Centropyge bicolor* | 429 | 271 | native ×3 | Meer | 3 |
-| 108 | *Acanthurus xanthopterus* | 426 | 396 | native ×3 | Meer | 3 |
-| 109 | *Abudefduf vaigiensis* | 425 | 58 | native ×3 | Meer | 3 |
-| 110 | *Caranx ignobilis* | 425 | 4721 | native ×3 | Brack/Meer | 3 |
-| 111 | *Halichoeres hortulanus* | 422 | 2107 | native ×3 | Meer | 3 |
+| 101 | *Chaetodon ulietensis* | 448 | 556 | native ×3 | Meer | 3 |
+| 102 | *Dischistodus melanotus* | 436 | 593 | native ×3 | Meer | 3 |
+| 103 | *Scarus altipinnis* | 433 | 1891 | native ×3 | Meer | 3 |
+| 104 | *Halichoeres trimaculatus* | 432 | 320 | native ×2 | Meer | 3 |
+| 105 | *Concholabrus fasciatus* | 430 | 2263 | native ×3 | Meer | 3 |
+| 106 | *Centropyge bicolor* | 429 | 271 | native ×3 | Meer | 3 |
+| 107 | *Acanthurus xanthopterus* | 426 | 396 | native ×3 | Meer | 3 |
+| 108 | *Abudefduf vaigiensis* | 425 | 58 | native ×3 | Meer | 3 |
+| 109 | *Caranx ignobilis* | 425 | 4721 | native ×3 | Brack/Meer | 3 |
+| 110 | *Halichoeres hortulanus* | 422 | 2107 | native ×3 | Meer | 3 |
 
 ### Level 3/nicht im Deck
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Level |
 |---|---|---|---|---|---|---|
-| 144 | *Naso brevirostris* | 324 | 198 | native ×1 | Meer | 3 |
-| 145 | *Thalassoma lutescens* | 323 | 280 | native ×2 | Meer | 3 |
-| 146 | *Lethrinus harak* | 322 | 200 | native ×3 | Brack/Meer | 3 |
-| 147 | *Pomacanthus semicirculatus* | 320 | 141 | native ×3 | Meer | 3 |
-| 148 | *Coris batuensis* | 318 | 313 | native ×2 | Meer | 3 |
-| 149 | *Cirripectes chelomatus* | 313 | 100 | native ×3 | Meer | 3 |
-| 150 | *Anampses neoguinaicus* | 312 | 185 | native ×3 | Meer | 3 |
-| 151 | *Diploprion bifasciatus* | 312 | 268 | native ×3 | Meer | 3 |
-| 152 | *Scarus niger* | 301 | 3652 | native ×3 | Meer | 3 |
-| 153 | *Diagramma labiosum* | 300 | – | – | Brack/Meer | 3 |
+| 143 | *Naso brevirostris* | 324 | 198 | native ×1 | Meer | 3 |
+| 144 | *Thalassoma lutescens* | 323 | 280 | native ×2 | Meer | 3 |
+| 145 | *Lethrinus harak* | 322 | 200 | native ×3 | Brack/Meer | 3 |
+| 146 | *Pomacanthus semicirculatus* | 320 | 141 | native ×3 | Meer | 3 |
+| 147 | *Coris batuensis* | 318 | 313 | native ×2 | Meer | 3 |
+| 148 | *Cirripectes chelomatus* | 313 | 100 | native ×3 | Meer | 3 |
+| 149 | *Anampses neoguinaicus* | 312 | 185 | native ×3 | Meer | 3 |
+| 150 | *Diploprion bifasciatus* | 312 | 268 | native ×3 | Meer | 3 |
+| 151 | *Scarus niger* | 301 | 3652 | native ×3 | Meer | 3 |
+| 152 | *Diagramma labiosum* | 300 | – | – | Brack/Meer | 3 |
 | | **Grenze** | | | | | |
-| 154 | *Amphiprion clarkii* | 297 | 92 | native ×3 | Meer | – |
-| 155 | *Scolopsis margaritifera* | 297 | 150 | native ×2 | Meer | – |
-| 156 | *Ascarosepion latimanus* | 294 | 48 | native ×2 | Meer | – |
-| 157 | *Halichoeres melanurus* | 294 | 350 | native ×2 | Meer | – |
-| 158 | *Sepioteuthis lessoniana* | 291 | 19 | native ×3 | Brack/Meer | – |
-| 159 | *Dascyllus trimaculatus* | 289 | 330 | native ×3 | Meer | – |
-| 160 | *Heniochus monoceros* | 289 | 39 | native ×3 | Meer | – |
-| 161 | *Pomacentrus adelus* | 288 | 892 | native ×3 | Meer | – |
-| 162 | *Acanthurus blochii* | 287 | 1387 | native ×2 | Meer | – |
-| 163 | *Lutjanus argentimaculatus* | 287 | 4826 | native ×3 | Süß/Brack/Meer | – |
+| 153 | *Amphiprion clarkii* | 297 | 92 | native ×3 | Meer | – |
+| 154 | *Scolopsis margaritifera* | 297 | 150 | native ×2 | Meer | – |
+| 155 | *Ascarosepion latimanus* | 294 | 48 | native ×2 | Meer | – |
+| 156 | *Halichoeres melanurus* | 294 | 350 | native ×2 | Meer | – |
+| 157 | *Sepioteuthis lessoniana* | 291 | 19 | native ×3 | Brack/Meer | – |
+| 158 | *Dascyllus trimaculatus* | 289 | 330 | native ×3 | Meer | – |
+| 159 | *Heniochus monoceros* | 289 | 39 | native ×3 | Meer | – |
+| 160 | *Pomacentrus adelus* | 288 | 892 | native ×3 | Meer | – |
+| 161 | *Acanthurus blochii* | 287 | 1387 | native ×2 | Meer | – |
+| 162 | *Lutjanus argentimaculatus* | 287 | 4826 | native ×3 | Süß/Brack/Meer | – |
 
 ## Abgleich mit Führern
 
 Das Rezept nennt keinen Führer.
 ## Änderungen gegenüber dem bestehenden Deck
 
-- neu: 1: *Diagramma labiosum*
-- entfallen: 0
+- neu: 0
+- entfallen: 1: *Hippocampus kuda*
 
 ## Ausgeschlossene Kandidaten
 
-<details><summary>558 Arten</summary>
+<details><summary>559 Arten</summary>
 
 | Art | iNat | Wasser | Grund |
 |---|---|---|---|
+| *Hippocampus kuda* | 842 | Brack/Meer | von Hand ausgeschlossen (Fast alle Beobachtungen stammen aus einem Monitoring in Nouméa, am Great Barrier Reef selbst ist das Seepferdchen kaum beobachtet.) |
 | *Gobiodon okinawae* | 93 | Meer | zu klein (höchstens 3.5 cm) |
 | *Toxotes chatareus* | 90 | Süß/Brack | kein Meeresfisch (Saltwater nicht gesetzt) |
 | *Eviota sebreei* | 72 | Meer | zu klein (höchstens 2.5 cm) |
