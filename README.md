@@ -301,7 +301,8 @@ die zusätzlichen) und den Bericht
 enthält je Art die Belege (Zählung je Quelle, FishBase/SeaLifeBase-Status in
 den Regionen, Salz/Süß, Treffer im Führer), die Highlights mit Begründung
 und Belegen, die Arten um jede Level-Grenze, den Abgleich mit den Führern,
-die ausgeschlossenen Kandidaten mit Grund und die nicht aufgelösten Namen.
+die Zahl der ausgeschlossenen Kandidaten je Grund, die von Hand
+ausgeschlossenen mit Namen und die nicht aufgelösten Namen.
 Dazu prüft er das Deck: welche Arten nur eine Quelle belegt (die
 Reihenfolge-Quelle ohne OBIS oder Verbreitungsdaten; OBIS zählt ohne seinen
 iNaturalist-Datensatz, der dieselben Beobachtungen spiegelt), welche endemisch
