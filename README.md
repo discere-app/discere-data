@@ -154,6 +154,11 @@ brauchen `formatVersion` 2:
 - Die `id` eines Subdecks bleibt über Updates gleich. An ihr erkennt die App
   das Subdeck wieder und behält, ob der Nutzer es abgeschaltet hat. Der
   `name` darf sich ändern.
+- Optional `learningMode`: Startwert des Subdecks, wenn es anders fragen
+  soll als das Deck, etwa nach Gattung statt Familie. Fehlt er, gilt der des
+  Decks. Wie dieser gilt er nur beim ersten Import. Eine App, die das Feld
+  nicht kennt, fragt das Subdeck im Modus des Decks ab; die Formatversion
+  steigt darum nicht.
 
 ### Decks ablösen (`supersedes`)
 
@@ -385,8 +390,8 @@ Ein Eintrag in `extraSubdecks` hängt ein Subdeck für eine andere Tiergruppe
 hinter die Levels, etwa die Wirbellosen eines Riffdecks, dessen Levels die
 Fische halten. Er nennt `id` (nicht `level-<n>`), `name` und `translations`
 wie ein Subdeck im Deck-Format, eigene `taxa` (iNat, dazu WoRMS-IDs, wenn
-die Region OBIS fragt) und `size`, optional eigene `filters`, `highlights`
-und `exclude`. Reihenfolge-Quelle (nur `inat`) und Region sind die des
+die Region OBIS fragt) und `size`, optional eigene `filters`, `highlights`,
+`exclude` und `learningMode`. Reihenfolge-Quelle (nur `inat`) und Region sind die des
 Rezepts. Die eigenen `filters` ersetzen die des Rezepts Schlüssel für
 Schlüssel, die übrigen gelten weiter; `minLengthCm: 0` hebt eine
 Mindestgröße auf.
@@ -401,6 +406,12 @@ umfassen die Kopffüßer der Levels). `speciesNames` des Decks ist die
 Vereinigung. Der Bericht hat je Subdeck einen eigenen Abschnitt mit Liste,
 Klasse je Art, Ausschlüssen, Prüfung und Grenze; mit den Führern gleicht er
 nur die Levels ab.
+
+Ein `learningMode` des Eintrags kommt ins Subdeck (siehe
+[Subdecks](#subdecks-levels)), etwa `genus` für Steinkorallen in einem Deck,
+das nach Familie fragt: Für Korallenfamilien gibt es kaum Volksnamen,
+Taucher benennen Korallen nach der Wuchsform, und die entspricht grob der
+Gattung.
 
 ### Danach
 

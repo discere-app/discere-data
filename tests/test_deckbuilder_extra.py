@@ -157,6 +157,17 @@ class ExtraSubdeckTest(unittest.TestCase):
         self.assertEqual(extra["speciesNames"], ["Coral one", "Snail tiny", "Clam giant"])
         self.assertEqual(deck["speciesNames"], [n for s in deck["subdecks"] for n in s["speciesNames"]])
 
+    def test_the_learning_mode_of_an_extra_subdeck_is_written_to_it(self):
+        self.write_recipe(self.with_extra(learningMode="genus"))
+        self.assertEqual(self.run_build(), build.EXIT_OK, self.stderr)
+        self.assertEqual(self.subdeck("invertebrates")["learningMode"], "genus")
+        self.assertNotIn("learningMode", self.subdeck("level-1"))
+        self.assertEqual(self.deck()["learningMode"], "family")
+
+    def test_without_a_learning_mode_the_extra_subdeck_has_none(self):
+        self.run_build()
+        self.assertNotIn("learningMode", self.subdeck("invertebrates"))
+
     def extra_section(self):
         return self.report().split("## Subdeck `invertebrates`")[1].split("\n## ")[0]
 

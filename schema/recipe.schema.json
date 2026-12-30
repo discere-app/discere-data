@@ -302,6 +302,7 @@
             "description": "Override the recipe's filters key by key; minLengthCm 0 lifts a minimum length.",
             "$ref": "#/properties/filters"
           },
+          "learningMode": { "$ref": "deck.schema.json#/$defs/subdeck/properties/learningMode" },
           "highlights": { "$ref": "#/properties/highlights" },
           "exclude": { "$ref": "#/properties/exclude" }
         }

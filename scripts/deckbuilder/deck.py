@@ -3,7 +3,8 @@
 #
 # Format 2 with one subdeck per level (deckbuilder/levels.py: ids level-1 …,
 # names in every app language), then the recipe's extra subdecks
-# (deckbuilder/extra.py) with the id and names the recipe gives them. What
+# (deckbuilder/extra.py) with the id, names and learning mode the recipe
+# gives them. What
 # the recipe sets is written anew on every run: name, description,
 # translations, learning settings, sources, speciesNames and subdecks, and
 # imageUrl/createdBy if the recipe has them.
@@ -92,6 +93,8 @@ def extra_subdeck(spec, species_names):
     if "translations" in spec:
         subdeck["translations"] = spec["translations"]
     subdeck["speciesNames"] = list(species_names)
+    if "learningMode" in spec:
+        subdeck["learningMode"] = spec["learningMode"]
     return subdeck
 
 
