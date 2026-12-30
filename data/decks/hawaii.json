@@ -1,23 +1,23 @@
 {
   "formatVersion": 2,
   "name": "Hawaii",
-  "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Hawaii-Inseln einschließlich der Nordwestlichen Hawaii-Inseln, mit vielen Arten, die es nur hier gibt. Level 1 enthält die häufigsten Arten und Highlights wie Riffmanta und Hawaii-Mönchsrobbe, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen.",
+  "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Hawaii-Inseln einschließlich der Nordwestlichen Hawaii-Inseln, mit vielen Arten, die es nur hier gibt. Level 1 enthält die häufigsten Arten und Highlights wie Riffmanta und Hawaii-Mönchsrobbe, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen.",
   "translations": {
     "de": {
       "name": "Hawaii",
-      "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Hawaii-Inseln einschließlich der Nordwestlichen Hawaii-Inseln, mit vielen Arten, die es nur hier gibt. Level 1 enthält die häufigsten Arten und Highlights wie Riffmanta und Hawaii-Mönchsrobbe, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen."
+      "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Hawaii-Inseln einschließlich der Nordwestlichen Hawaii-Inseln, mit vielen Arten, die es nur hier gibt. Level 1 enthält die häufigsten Arten und Highlights wie Riffmanta und Hawaii-Mönchsrobbe, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen."
     },
     "en": {
       "name": "Hawaii",
-      "description": "Reef fish, sharks, rays, sea turtles, cephalopods and marine mammals of the Hawaiian Islands including the Northwestern Hawaiian Islands, with many species found nowhere else. Level 1 holds the most common species and highlights such as the reef manta and Hawaiian monk seal, Levels 2 and 3 further species by frequency. A further subdeck covers invertebrates and corals."
+      "description": "Reef fish, sharks, rays, sea turtles, cephalopods and marine mammals of the Hawaiian Islands including the Northwestern Hawaiian Islands, with many species found nowhere else. Level 1 holds the most common species and highlights such as the reef manta and Hawaiian monk seal, Levels 2 and 3 further species by frequency. Further subdecks cover corals, asked by genus, and other invertebrates."
     },
     "fr": {
       "name": "Hawaï",
-      "description": "Poissons de récif, requins, raies, tortues marines, céphalopodes et mammifères marins de l'archipel d'Hawaï, îles du Nord-Ouest comprises, avec de nombreuses espèces qui n'existent nulle part ailleurs. Le niveau 1 réunit les espèces les plus communes et des incontournables comme la raie manta de récif et le phoque moine d'Hawaï, les niveaux 2 et 3 d'autres espèces par fréquence. Un sous-paquet supplémentaire réunit invertébrés et coraux."
+      "description": "Poissons de récif, requins, raies, tortues marines, céphalopodes et mammifères marins de l'archipel d'Hawaï, îles du Nord-Ouest comprises, avec de nombreuses espèces qui n'existent nulle part ailleurs. Le niveau 1 réunit les espèces les plus communes et des incontournables comme la raie manta de récif et le phoque moine d'Hawaï, les niveaux 2 et 3 d'autres espèces par fréquence. Des sous-paquets supplémentaires réunissent les coraux, demandés par genre, et d'autres invertébrés."
     },
     "es": {
       "name": "Hawái",
-      "description": "Peces de arrecife, tiburones, rayas, tortugas marinas, cefalópodos y mamíferos marinos de las islas de Hawái, incluidas las islas de Sotavento, con muchas especies que no existen en ningún otro lugar. El nivel 1 reúne las especies más comunes y joyas como la manta de arrecife y la foca monje de Hawái, los niveles 2 y 3 otras especies por frecuencia. Un submazo adicional reúne invertebrados y corales."
+      "description": "Peces de arrecife, tiburones, rayas, tortugas marinas, cefalópodos y mamíferos marinos de las islas de Hawái, incluidas las islas de Sotavento, con muchas especies que no existen en ningún otro lugar. El nivel 1 reúne las especies más comunes y joyas como la manta de arrecife y la foca monje de Hawái, los niveles 2 y 3 otras especies por frecuencia. Otros submazos reúnen los corales, preguntados por género, y otros invertebrados."
     }
   },
   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Reef_Triggerfish_1.JPG/330px-Reef_Triggerfish_1.JPG",
@@ -198,6 +198,29 @@
     "Ctenochaetus hawaiiensis",
     "Heteropriacanthus carolinus",
     "Acanthurus nigroris",
+    "Pocillopora meandrina",
+    "Montipora capitata",
+    "Porites lobata",
+    "Pocillopora grandis",
+    "Lobactis scutaria",
+    "Pavona varians",
+    "Pocillopora damicornis",
+    "Porites evermanni",
+    "Montipora patula",
+    "Tubastraea coccinea",
+    "Montipora flabellata",
+    "Porites compressa",
+    "Leptastrea purpurea",
+    "Cladopsammia eguchii",
+    "Cyphastrea ocellina",
+    "Cycloseris vaughani",
+    "Leptastrea bewickensis",
+    "Pocillopora verrucosa",
+    "Porites rus",
+    "Pavona duerdeni",
+    "Leptoseris incrustans",
+    "Porites hawaiiensis",
+    "Leptastrea transversa",
     "Echinometra mathaei",
     "Actinopyga varians",
     "Heterocentrotus mamillatus",
@@ -205,7 +228,6 @@
     "Holothuria atra",
     "Hypselodoris imperialis",
     "Diadema savignyi",
-    "Pocillopora meandrina",
     "Mauritia mauritiana",
     "Culcita novaeguineae",
     "Halgerda terramtuentis",
@@ -220,7 +242,6 @@
     "Calcinus pictus",
     "Phyllidia varicosa",
     "Echinometra oblonga",
-    "Montipora capitata",
     "Pteraeolidia semperi",
     "Mauritia maculifera",
     "Linckia multifora",
@@ -235,6 +256,8 @@
     "Tambja morosa",
     "Thorunna daniellae",
     "Mithrodia fisheri",
+    "Plakobranchus ocellatus",
+    "Exaiptasia diaphana",
     "Charonia tritonis",
     "Hymenocera picta",
     "Panulirus marginatus"
@@ -456,20 +479,64 @@
       ]
     },
     {
-      "id": "invertebrates",
-      "name": "Wirbellose & Korallen",
+      "id": "corals",
+      "name": "Korallen",
       "translations": {
         "de": {
-          "name": "Wirbellose & Korallen"
+          "name": "Korallen"
         },
         "en": {
-          "name": "Invertebrates & Corals"
+          "name": "Corals"
         },
         "fr": {
-          "name": "Invertébrés et coraux"
+          "name": "Coraux"
         },
         "es": {
-          "name": "Invertebrados y corales"
+          "name": "Corales"
+        }
+      },
+      "speciesNames": [
+        "Pocillopora meandrina",
+        "Montipora capitata",
+        "Porites lobata",
+        "Pocillopora grandis",
+        "Lobactis scutaria",
+        "Pavona varians",
+        "Pocillopora damicornis",
+        "Porites evermanni",
+        "Montipora patula",
+        "Tubastraea coccinea",
+        "Montipora flabellata",
+        "Porites compressa",
+        "Leptastrea purpurea",
+        "Cladopsammia eguchii",
+        "Cyphastrea ocellina",
+        "Cycloseris vaughani",
+        "Leptastrea bewickensis",
+        "Pocillopora verrucosa",
+        "Porites rus",
+        "Pavona duerdeni",
+        "Leptoseris incrustans",
+        "Porites hawaiiensis",
+        "Leptastrea transversa"
+      ],
+      "learningMode": "genus"
+    },
+    {
+      "id": "invertebrates",
+      "name": "Wirbellose",
+      "translations": {
+        "de": {
+          "name": "Wirbellose"
+        },
+        "en": {
+          "name": "Invertebrates"
+        },
+        "fr": {
+          "name": "Invertébrés"
+        },
+        "es": {
+          "name": "Invertebrados"
         }
       },
       "speciesNames": [
@@ -480,7 +547,6 @@
         "Holothuria atra",
         "Hypselodoris imperialis",
         "Diadema savignyi",
-        "Pocillopora meandrina",
         "Mauritia mauritiana",
         "Culcita novaeguineae",
         "Halgerda terramtuentis",
@@ -495,7 +561,6 @@
         "Calcinus pictus",
         "Phyllidia varicosa",
         "Echinometra oblonga",
-        "Montipora capitata",
         "Pteraeolidia semperi",
         "Mauritia maculifera",
         "Linckia multifora",
@@ -510,6 +575,8 @@
         "Tambja morosa",
         "Thorunna daniellae",
         "Mithrodia fisheri",
+        "Plakobranchus ocellatus",
+        "Exaiptasia diaphana",
         "Charonia tritonis",
         "Hymenocera picta",
         "Panulirus marginatus"

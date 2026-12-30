@@ -1,23 +1,23 @@
 {
   "formatVersion": 2,
   "name": "Great Barrier Reef & Korallenmeer",
-  "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger des Great Barrier Reef, Neukaledoniens und Vanuatus. Level 1 enthält die häufigsten Arten und Highlights wie Napoleon, Riffmanta und Dugong, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen.",
+  "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger des Great Barrier Reef, Neukaledoniens und Vanuatus. Level 1 enthält die häufigsten Arten und Highlights wie Napoleon, Riffmanta und Dugong, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen.",
   "translations": {
     "de": {
       "name": "Great Barrier Reef & Korallenmeer",
-      "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger des Great Barrier Reef, Neukaledoniens und Vanuatus. Level 1 enthält die häufigsten Arten und Highlights wie Napoleon, Riffmanta und Dugong, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen."
+      "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger des Great Barrier Reef, Neukaledoniens und Vanuatus. Level 1 enthält die häufigsten Arten und Highlights wie Napoleon, Riffmanta und Dugong, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen."
     },
     "en": {
       "name": "Great Barrier Reef & Coral Sea",
-      "description": "Reef fish, sharks, rays, sea turtles, cephalopods and marine mammals of the Great Barrier Reef, New Caledonia and Vanuatu. Level 1 holds the most common species and highlights such as the humphead wrasse, reef manta and dugong, Levels 2 and 3 further species by frequency. A further subdeck covers invertebrates and corals."
+      "description": "Reef fish, sharks, rays, sea turtles, cephalopods and marine mammals of the Great Barrier Reef, New Caledonia and Vanuatu. Level 1 holds the most common species and highlights such as the humphead wrasse, reef manta and dugong, Levels 2 and 3 further species by frequency. Further subdecks cover corals, asked by genus, and other invertebrates."
     },
     "fr": {
       "name": "Grande Barrière de corail et mer de Corail",
-      "description": "Poissons de récif, requins, raies, tortues marines, céphalopodes et mammifères marins de la Grande Barrière de corail, de la Nouvelle-Calédonie et du Vanuatu. Le niveau 1 réunit les espèces les plus communes et des incontournables comme le napoléon, la raie manta de récif et le dugong, les niveaux 2 et 3 d'autres espèces par fréquence. Un sous-paquet supplémentaire réunit invertébrés et coraux."
+      "description": "Poissons de récif, requins, raies, tortues marines, céphalopodes et mammifères marins de la Grande Barrière de corail, de la Nouvelle-Calédonie et du Vanuatu. Le niveau 1 réunit les espèces les plus communes et des incontournables comme le napoléon, la raie manta de récif et le dugong, les niveaux 2 et 3 d'autres espèces par fréquence. Des sous-paquets supplémentaires réunissent les coraux, demandés par genre, et d'autres invertébrés."
     },
     "es": {
       "name": "Gran Barrera de Coral y mar del Coral",
-      "description": "Peces de arrecife, tiburones, rayas, tortugas marinas, cefalópodos y mamíferos marinos de la Gran Barrera de Coral, Nueva Caledonia y Vanuatu. El nivel 1 reúne las especies más comunes y joyas como el pez napoleón, la manta de arrecife y el dugongo, los niveles 2 y 3 otras especies por frecuencia. Un submazo adicional reúne invertebrados y corales."
+      "description": "Peces de arrecife, tiburones, rayas, tortugas marinas, cefalópodos y mamíferos marinos de la Gran Barrera de Coral, Nueva Caledonia y Vanuatu. El nivel 1 reúne las especies más comunes y joyas como el pez napoleón, la manta de arrecife y el dugongo, los niveles 2 y 3 otras especies por frecuencia. Otros submazos reúnen los corales, preguntados por género, y otros invertebrados."
     }
   },
   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Agincourt_Reef%2C_Great_Barrier_Reef%2C_Queensland_%28483804%29_%289440777727%29.jpg/330px-Agincourt_Reef%2C_Great_Barrier_Reef%2C_Queensland_%28483804%29_%289440777727%29.jpg",
@@ -199,6 +199,46 @@
     "Diploprion bifasciatus",
     "Scarus niger",
     "Diagramma labiosum",
+    "Pocillopora damicornis",
+    "Turbinaria reniformis",
+    "Galaxea fascicularis",
+    "Pocillopora verrucosa",
+    "Diploastrea heliopora",
+    "Fimbriaphyllia ancora",
+    "Fungia fungites",
+    "Duncanopsammia peltata",
+    "Plerogyra sinuosa",
+    "Echinopora lamellosa",
+    "Acropora florida",
+    "Pocillopora grandis",
+    "Tubastraea micranthus",
+    "Acropora humilis",
+    "Acropora millepora",
+    "Pectinia lactuca",
+    "Echinopora horrida",
+    "Pavona decussata",
+    "Heliofungia actiniformis",
+    "Trachyphyllia geoffroyi",
+    "Porites cylindrica",
+    "Montipora digitata",
+    "Herpolitha limax",
+    "Leptoria phrygia",
+    "Acropora gemmifera",
+    "Physogyra lichtensteini",
+    "Polyphyllia talpina",
+    "Pachyseris speciosa",
+    "Pavona cactus",
+    "Merulina scabricula",
+    "Acanthastrea pachysepta",
+    "Acropora muricata",
+    "Psammocora haimiana",
+    "Acropora spathulata",
+    "Isopora palifera",
+    "Astrea curta",
+    "Tubastraea coccinea",
+    "Mycedium elephantotus",
+    "Pachyseris rugosa",
+    "Pavona varians",
     "Tridacna maxima",
     "Linckia laevigata",
     "Tridacna gigas",
@@ -225,7 +265,6 @@
     "Cypraea tigris",
     "Holothuria edulis",
     "Monetaria annulus",
-    "Pocillopora damicornis",
     "Goniobranchus fidelis",
     "Hippopus hippopus",
     "Aplysia argus",
@@ -236,6 +275,7 @@
     "Diadema setosum",
     "Stenopus hispidus",
     "Anneissia bennetti",
+    "Chicoreus ramosus",
     "Charonia tritonis",
     "Odontodactylus scyllarus",
     "Hexabranchus sanguineus"
@@ -458,20 +498,81 @@
       ]
     },
     {
-      "id": "invertebrates",
-      "name": "Wirbellose & Korallen",
+      "id": "corals",
+      "name": "Korallen",
       "translations": {
         "de": {
-          "name": "Wirbellose & Korallen"
+          "name": "Korallen"
         },
         "en": {
-          "name": "Invertebrates & Corals"
+          "name": "Corals"
         },
         "fr": {
-          "name": "Invertébrés et coraux"
+          "name": "Coraux"
         },
         "es": {
-          "name": "Invertebrados y corales"
+          "name": "Corales"
+        }
+      },
+      "speciesNames": [
+        "Pocillopora damicornis",
+        "Turbinaria reniformis",
+        "Galaxea fascicularis",
+        "Pocillopora verrucosa",
+        "Diploastrea heliopora",
+        "Fimbriaphyllia ancora",
+        "Fungia fungites",
+        "Duncanopsammia peltata",
+        "Plerogyra sinuosa",
+        "Echinopora lamellosa",
+        "Acropora florida",
+        "Pocillopora grandis",
+        "Tubastraea micranthus",
+        "Acropora humilis",
+        "Acropora millepora",
+        "Pectinia lactuca",
+        "Echinopora horrida",
+        "Pavona decussata",
+        "Heliofungia actiniformis",
+        "Trachyphyllia geoffroyi",
+        "Porites cylindrica",
+        "Montipora digitata",
+        "Herpolitha limax",
+        "Leptoria phrygia",
+        "Acropora gemmifera",
+        "Physogyra lichtensteini",
+        "Polyphyllia talpina",
+        "Pachyseris speciosa",
+        "Pavona cactus",
+        "Merulina scabricula",
+        "Acanthastrea pachysepta",
+        "Acropora muricata",
+        "Psammocora haimiana",
+        "Acropora spathulata",
+        "Isopora palifera",
+        "Astrea curta",
+        "Tubastraea coccinea",
+        "Mycedium elephantotus",
+        "Pachyseris rugosa",
+        "Pavona varians"
+      ],
+      "learningMode": "genus"
+    },
+    {
+      "id": "invertebrates",
+      "name": "Wirbellose",
+      "translations": {
+        "de": {
+          "name": "Wirbellose"
+        },
+        "en": {
+          "name": "Invertebrates"
+        },
+        "fr": {
+          "name": "Invertébrés"
+        },
+        "es": {
+          "name": "Invertebrados"
         }
       },
       "speciesNames": [
@@ -501,7 +602,6 @@
         "Cypraea tigris",
         "Holothuria edulis",
         "Monetaria annulus",
-        "Pocillopora damicornis",
         "Goniobranchus fidelis",
         "Hippopus hippopus",
         "Aplysia argus",
@@ -512,6 +612,7 @@
         "Diadema setosum",
         "Stenopus hispidus",
         "Anneissia bennetti",
+        "Chicoreus ramosus",
         "Charonia tritonis",
         "Odontodactylus scyllarus",
         "Hexabranchus sanguineus"

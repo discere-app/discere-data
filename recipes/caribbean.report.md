@@ -412,8 +412,132 @@ Je 10 Arten vor und nach jeder Level-Grenze, in der Reihenfolge, in der die Leve
 
 ## Änderungen gegenüber dem bestehenden Deck
 
-- neu: 1: *Physalia physalis*
-- entfallen: 1: *Isostichopus badionotus*
+- neu: 40: *Acropora prolifera*, *Agaricia humilis*, *Agaricia lamarcki*, *Agaricia tenuifolia*, *Anamobaea orstedii*, *Aplysina cauliformis*, *Bartholomea annulata*, *Bispira brunnea*, *Cassiopea andromeda*, *Cerithium litteratum*, *Dendrogyra cylindrus*, *Dichocoenia stokesii*, *Eucidaris tribuloides*, *Eusmilia fastigiata*, *Fasciolaria tulipa*, *Favia fragum*, *Helioseris cucullata*, *Holothuria mexicana*, *Ircinia felix*, *Isophyllia rigida*, *Isophyllia sinuosa*, *Isostichopus badionotus*, *Madracis auretenra*, *Madracis decactis*, *Manicina areolata*, *Meandrina meandrites*, *Mussa angulosa*, *Mycetophyllia aliciae*, *Mycetophyllia lamarckiana*, *Niphates digitalis*, *Orbicella franksi*, *Petrochirus diogenes*, *Porites divaricata*, *Pseudodiploria clivosa*, *Scolymia cubensis*, *Siderastrea radians*, *Solenastrea bournoni*, *Stephanocoenia intersepta*, *Stichodactyla helianthus*, *Tubastraea coccinea*
+- entfallen: 0
+
+## Subdeck `corals` (40)
+
+Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arten, die schon in einem Level oder einem früheren Subdeck stehen, bleiben draußen; die Führer werden nicht abgeglichen.
+
+- iNaturalist: 70 Taxa (Seiten: 1)
+- OBIS: 276 Arten mit Nachweisen außer iNaturalist
+- ausgeschlossen: 18
+  - zu wenige Nachweise: 18
+
+### iNaturalist-Namen zugeordnet
+
+Keine (`recipes/inat_names.json`).
+
+### Von Hand ausgeschlossen
+
+| Art | iNat | Grund |
+|---|---|---|
+
+### Highlights
+
+| Highlight | Begründung | Rang | Belege | Status |
+|---|---|---|---|---|
+| *Acropora cervicornis* | Die Hirschgeweihkoralle baute einst die Flachriffe der Karibik und ist heute vom Aussterben bedroht; sie wird in Riffgärten nachgezüchtet. | 15 | Reihenfolge-Quelle, OBIS, Verbreitung | corals |
+
+### Prüfung
+
+- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 40/40 (100 %)
+- Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
+- Arten ohne Volksnamen `de` in der Referenz-DB: 40/40 (100 %)
+- Arten ohne Volksnamen `en` in der Referenz-DB: 0/40 (0 %)
+- Familien ohne Volksnamen `de`: 11/11 (100 %): *Acroporidae*, *Agariciidae*, *Astrocoeniidae*, *Dendrophylliidae*, *Faviidae*, *Meandrinidae*, *Merulinidae*, *Milleporidae*, *Pocilloporidae*, *Poritidae*, *Rhizangiidae*
+- Familien ohne Volksnamen `en`: 10/11 (91 %): *Acroporidae*, *Agariciidae*, *Astrocoeniidae*, *Dendrophylliidae*, *Faviidae*, *Meandrinidae*, *Merulinidae*, *Pocilloporidae*, *Poritidae*, *Rhizangiidae*
+
+Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
+
+**Arten ohne zweite, unabhängige Quelle:**
+
+Keine.
+
+**Eine Art unter zwei Einträgen?** Deck-Arten mit gleichem Volksnamen oder gemeinsamem wissenschaftlichem Namen:
+
+- gleicher Volksname `en` „Lettuce coral“: *Agaricia agaricites*, *Agaricia tenuifolia*
+
+### Arten
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse |
+|---|---|---|---|---|---|---|
+| 1 | *Porites astreoides* | 2571 | 32603 | native ×5 | Meer | Hexacorallia |
+| 2 | *Acropora palmata* | 2528 | 9319 | native ×28 | Meer | Hexacorallia |
+| 3 | *Pseudodiploria strigosa* | 2432 | 18901 | native ×7 | Meer | Hexacorallia |
+| 4 | *Montastraea cavernosa* | 2086 | 22791 | native ×7 | Meer | Hexacorallia |
+| 5 | *Diploria labyrinthiformis* | 1653 | 7712 | native ×5 | Meer | Hexacorallia |
+| 6 | *Siderastrea siderea* | 1584 | 28060 | native ×26 | Meer | Hexacorallia |
+| 7 | *Orbicella faveolata* | 1537 | 29530 | native ×3 | Meer | Hexacorallia |
+| 8 | *Orbicella annularis* | 1461 | 26956 | native ×7 | Meer | Hexacorallia |
+| 9 | *Agaricia agaricites* | 1299 | 19334 | native ×22 | Meer | Hexacorallia |
+| 10 | *Millepora alcicornis* | 1231 | 9704 | native ×4 | Brack/Meer | Hydrozoa |
+| 11 | *Porites porites* | 1220 | 13329 | native ×20 | Meer | Hexacorallia |
+| 12 | *Colpophyllia natans* | 1031 | 11954 | native ×5 | Meer | Hexacorallia |
+| 13 | *Millepora complanata* | 1004 | 7559 | native ×3 | Brack/Meer | Hydrozoa |
+| 14 | *Pseudodiploria clivosa* | 919 | 2786 | native ×6 | Meer | Hexacorallia |
+| 15 | *Acropora cervicornis* (Highlight; 382 Beobachter) | 914 | 2503 | native ×28 | Meer | Hexacorallia |
+| 16 | *Eusmilia fastigiata* | 682 | 2953 | native ×20 | Meer | Hexacorallia |
+| 17 | *Siderastrea radians* | 669 | 4388 | native ×26 | Meer | Hexacorallia |
+| 18 | *Manicina areolata* | 608 | 870 | native ×27 | Meer | Hexacorallia |
+| 19 | *Meandrina meandrites* | 601 | 5643 | native ×9 | Meer | Hexacorallia |
+| 20 | *Agaricia lamarcki* | 520 | 3359 | native ×15 | Meer | Hexacorallia |
+| 21 | *Madracis auretenra* | 510 | 614 | native ×24 | Meer | Hexacorallia |
+| 22 | *Dendrogyra cylindrus* | 504 | 537 | native ×4 | Meer | Hexacorallia |
+| 23 | *Tubastraea coccinea* | 406 | 771 | native ×3 | Meer | Hexacorallia |
+| 24 | *Agaricia tenuifolia* | 366 | 11112 | native ×5 | Meer | Hexacorallia |
+| 25 | *Scolymia cubensis* | 351 | 219 | native ×27 | Meer | Hexacorallia |
+| 26 | *Madracis decactis* | 345 | 3828 | native ×12 | Meer | Hexacorallia |
+| 27 | *Dichocoenia stokesii* | 308 | 3455 | native ×10 | Meer | Hexacorallia |
+| 28 | *Favia fragum* | 281 | 1727 | native ×28 | Meer | Hexacorallia |
+| 29 | *Stephanocoenia intersepta* | 208 | 8618 | native ×20 | Meer | Hexacorallia |
+| 30 | *Mussa angulosa* | 188 | 426 | native ×27 | Meer | Hexacorallia |
+| 31 | *Acropora prolifera* | 139 | 129 | native ×16 | Meer | Hexacorallia |
+| 32 | *Mycetophyllia aliciae* | 135 | 711 | native ×26 | Meer | Hexacorallia |
+| 33 | *Solenastrea bournoni* | 122 | 868 | native ×3 | Meer | Hexacorallia |
+| 34 | *Agaricia humilis* | 120 | 1453 | native ×11 | Meer | Hexacorallia |
+| 35 | *Helioseris cucullata* | 118 | 1582 | native ×15 | Meer | Hexacorallia |
+| 36 | *Isophyllia sinuosa* | 94 | 337 | native ×28 | Meer | Hexacorallia |
+| 37 | *Isophyllia rigida* | 90 | 524 | native ×27 | Meer | Hexacorallia |
+| 38 | *Mycetophyllia lamarckiana* | 63 | 828 | native ×27 | Meer | Hexacorallia |
+| 39 | *Orbicella franksi* | 60 | 15532 | native ×3 | Meer | Hexacorallia |
+| 40 | *Porites divaricata* | 53 | 1367 | native ×10 | Meer | Hexacorallia |
+
+### Grenzfälle
+
+Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
+|---|---|---|---|---|---|---|---|
+| 31 | *Acropora prolifera* | 139 | 129 | native ×16 | Meer | Hexacorallia | ja |
+| 32 | *Mycetophyllia aliciae* | 135 | 711 | native ×26 | Meer | Hexacorallia | ja |
+| 33 | *Solenastrea bournoni* | 122 | 868 | native ×3 | Meer | Hexacorallia | ja |
+| 34 | *Agaricia humilis* | 120 | 1453 | native ×11 | Meer | Hexacorallia | ja |
+| 35 | *Helioseris cucullata* | 118 | 1582 | native ×15 | Meer | Hexacorallia | ja |
+| 36 | *Isophyllia sinuosa* | 94 | 337 | native ×28 | Meer | Hexacorallia | ja |
+| 37 | *Isophyllia rigida* | 90 | 524 | native ×27 | Meer | Hexacorallia | ja |
+| 38 | *Mycetophyllia lamarckiana* | 63 | 828 | native ×27 | Meer | Hexacorallia | ja |
+| 39 | *Orbicella franksi* | 60 | 15532 | native ×3 | Meer | Hexacorallia | ja |
+| 40 | *Porites divaricata* | 53 | 1367 | native ×10 | Meer | Hexacorallia | ja |
+| | **Grenze** | | | | | | |
+| 41 | *Porites furcata* | 42 | 1532 | native ×8 | Meer | ? | nein |
+| 42 | *Meandrina jacksoni* | 41 | 84 | native ×1 | Meer | ? | nein |
+| 43 | *Cladocora arbuscula* | 39 | 306 | native ×27 | Meer | ? | nein |
+| 44 | *Scolymia lacera* | 35 | 125 | native ×3 | Meer | ? | nein |
+| 45 | *Phyllangia americana* | 34 | 208 | native ×1 | Meer | ? | nein |
+| 46 | *Solenastrea hyades* | 33 | 165 | native ×1 | Meer | ? | nein |
+| 47 | *Meandrina danae* | 27 | 36 | native ×20 | Meer | ? | nein |
+| 48 | *Mycetophyllia ferox* | 23 | 809 | native ×27 | Meer | ? | nein |
+| 49 | *Porites branneri* | 23 | 88 | native ×3 | Meer | ? | nein |
+| 50 | *Mycetophyllia danaana* | 22 | 176 | native ×1 | Meer | ? | nein |
+
+### Nicht aufgelöste Namen
+
+<details><summary>1 Namen</summary>
+
+*Pseudomadrepora carolina* (1)
+
+</details>
 
 ## Subdeck `invertebrates` (40)
 
@@ -421,8 +545,9 @@ Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arte
 
 - iNaturalist: 2648 Taxa (Seiten: 6)
 - OBIS: 13198 Arten mit Nachweisen außer iNaturalist
-- ausgeschlossen: 687
+- ausgeschlossen: 727
   - zu wenige Nachweise: 630
+  - schon in einem anderen Subdeck: 40
   - kein Meeresfisch: 29
   - von Hand ausgeschlossen: 19
   - nur tiefer als die Tauchgrenze: 9
@@ -459,18 +584,17 @@ Keine (`recipes/inat_names.json`).
 
 | Highlight | Begründung | Rang | Belege | Status |
 |---|---|---|---|---|
-| *Acropora cervicornis* | Die Hirschgeweihkoralle baute einst die Flachriffe der Karibik und ist heute vom Aussterben bedroht; sie wird in Riffgärten nachgezüchtet. | 40 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
-| *Ancylomenes pedersoni* | Die Pederson-Putzergarnele betreibt in Anemonen Putzerstationen, an denen Fische Schlange stehen. | 37 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
-| *Astrophyton muricatum* | Das Gorgonenhaupt entfaltet nachts seine verzweigten Arme auf Gorgonien, ein Höhepunkt jedes Nachttauchgangs. | 79 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
+| *Ancylomenes pedersoni* | Die Pederson-Putzergarnele betreibt in Anemonen Putzerstationen, an denen Fische Schlange stehen. | 24 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
+| *Astrophyton muricatum* | Das Gorgonenhaupt entfaltet nachts seine verzweigten Arme auf Gorgonien, ein Höhepunkt jedes Nachttauchgangs. | 59 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
 
 ### Prüfung
 
 - Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 40/40 (100 %)
 - Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
-- Arten ohne Volksnamen `de` in der Referenz-DB: 34/40 (85 %)
+- Arten ohne Volksnamen `de` in der Referenz-DB: 32/40 (80 %)
 - Arten ohne Volksnamen `en` in der Referenz-DB: 0/40 (0 %)
-- Familien ohne Volksnamen `de`: 31/31 (100 %): *Acroporidae*, *Actiniidae*, *Agariciidae*, *Amphinomidae*, *Aplysiidae*, *Aplysinidae*, *Callyspongiidae*, *Diadematidae*, *Diogenidae*, *Echinometridae*, *Faviidae*, *Gorgoniidae*, *Gorgonocephalidae*, *Inachidae*, *Merulinidae*, *Milleporidae*, *Oreasteridae*, *Ovulidae*, *Palaemonidae*, *Palinuridae*, *Petrosiidae*, *Physaliidae*, *Plakobranchidae*, *Poritidae*, *Rhizangiidae*, *Sabellidae*, *Serpulidae*, *Stenopodidae*, *Strombidae*, *Toxopneustidae*, *Zoanthidae*
-- Familien ohne Volksnamen `en`: 22/31 (71 %): *Acroporidae*, *Actiniidae*, *Agariciidae*, *Amphinomidae*, *Aplysinidae*, *Callyspongiidae*, *Diadematidae*, *Echinometridae*, *Faviidae*, *Gorgoniidae*, *Gorgonocephalidae*, *Inachidae*, *Merulinidae*, *Oreasteridae*, *Petrosiidae*, *Physaliidae*, *Plakobranchidae*, *Poritidae*, *Rhizangiidae*, *Serpulidae*, *Toxopneustidae*, *Zoanthidae*
+- Familien ohne Volksnamen `de`: 34/34 (100 %): *Actiniidae*, *Aiptasiidae*, *Amphinomidae*, *Aplysiidae*, *Aplysinidae*, *Callyspongiidae*, *Cassiopeidae*, *Cerithiidae*, *Cidaridae*, *Diadematidae*, *Diogenidae*, *Echinometridae*, *Fasciolariidae*, *Gorgoniidae*, *Gorgonocephalidae*, *Holothuriidae*, *Inachidae*, *Irciniidae*, *Niphatidae*, *Oreasteridae*, *Ovulidae*, *Palaemonidae*, *Palinuridae*, *Petrosiidae*, *Physaliidae*, *Plakobranchidae*, *Sabellidae*, *Serpulidae*, *Stenopodidae*, *Stichodactylidae*, *Stichopodidae*, *Strombidae*, *Toxopneustidae*, *Zoanthidae*
+- Familien ohne Volksnamen `en`: 23/34 (68 %): *Actiniidae*, *Aiptasiidae*, *Amphinomidae*, *Aplysinidae*, *Callyspongiidae*, *Cassiopeidae*, *Cidaridae*, *Diadematidae*, *Echinometridae*, *Gorgoniidae*, *Gorgonocephalidae*, *Inachidae*, *Irciniidae*, *Niphatidae*, *Oreasteridae*, *Petrosiidae*, *Physaliidae*, *Plakobranchidae*, *Serpulidae*, *Stichodactylidae*, *Stichopodidae*, *Toxopneustidae*, *Zoanthidae*
 
 Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
 
@@ -494,38 +618,38 @@ Keine.
 | 6 | *Condylactis gigantea* | 3152 | 87 | native ×2 | Meer | Hexacorallia |
 | 7 | *Diadema antillarum* | 3100 | 1944 | native ×8 | Meer | Echinoidea |
 | 8 | *Echinometra lucunter* | 2826 | 815 | native ×5 | Meer | Echinoidea |
-| 9 | *Porites astreoides* | 2511 | 32603 | native ×5 | Meer | Hexacorallia |
-| 10 | *Acropora palmata* | 2445 | 9331 | native ×28 | Meer | Hexacorallia |
-| 11 | *Cyphoma gibbosum* | 2442 | 580 | native ×6 | Meer | Gastropoda |
-| 12 | *Pseudodiploria strigosa* | 2335 | 18912 | native ×7 | Meer | Hexacorallia |
-| 13 | *Spirobranchus giganteus* | 2326 | 72 | native ×2 | Meer | Polychaeta |
-| 14 | *Elysia crispata* | 2286 | 197 | native ×5 | Meer | Gastropoda |
-| 15 | *Hermodice carunculata* | 2244 | 232 | native ×3 | Meer | Polychaeta |
-| 16 | *Montastraea cavernosa* | 2026 | 22791 | native ×7 | Meer | Hexacorallia |
-| 17 | *Stenorhynchus seticornis* | 1903 | 620 | native ×26 | Meer | Malacostraca |
-| 18 | *Xestospongia muta* | 1760 | 966 | native ×5 | Brack/Meer | Demospongiae |
-| 19 | *Tripneustes ventricosus* | 1681 | 622 | native ×3 | Meer | Echinoidea |
-| 20 | *Diploria labyrinthiformis* | 1597 | 7723 | native ×5 | Meer | Hexacorallia |
-| 21 | *Stenopus hispidus* | 1565 | 248 | native ×4 | Meer | Malacostraca |
-| 22 | *Siderastrea siderea* | 1529 | 28065 | native ×26 | Meer | Hexacorallia |
-| 23 | *Orbicella faveolata* | 1492 | 29530 | native ×3 | Meer | Hexacorallia |
-| 24 | *Orbicella annularis* | 1421 | 26957 | native ×7 | Meer | Hexacorallia |
-| 25 | *Sabellastarte magnifica* | 1359 | 51 | native ×3 | Meer | Polychaeta |
-| 26 | *Agaricia agaricites* | 1293 | 19334 | native ×22 | Meer | Hexacorallia |
-| 27 | *Aplysina fistularis* | 1280 | 140 | native ×6 | Brack/Meer | Demospongiae |
-| 28 | *Palythoa caribaeorum* | 1270 | 1523 | native ×1 | Meer | Hexacorallia |
-| 29 | *Aplysia dactylomela* | 1239 | 68 | native ×5 | Meer | Gastropoda |
-| 30 | *Millepora alcicornis* | 1190 | 9704 | native ×4 | Brack/Meer | Hydrozoa |
-| 31 | *Porites porites* | 1180 | 13329 | native ×20 | Meer | Hexacorallia |
-| 32 | *Aiolochroia crassa* | 1068 | 114 | native ×6 | Brack/Meer | Demospongiae |
-| 33 | *Colpophyllia natans* | 1005 | 11954 | native ×5 | Meer | Hexacorallia |
-| 34 | *Clibanarius tricolor* | 990 | 87 | native ×4 | Meer | Malacostraca |
-| 35 | *Callyspongia plicifera* | 965 | – | native ×4 | Meer | Demospongiae |
-| 36 | *Millepora complanata* | 952 | 7558 | native ×3 | Brack/Meer | Hydrozoa |
-| 37 | *Ancylomenes pedersoni* (Highlight; 335 Beobachter) | 914 | 136 | native ×2 | Meer | Malacostraca |
-| 38 | *Aplysina archeri* | 906 | 72 | native ×2 | Brack/Meer | Demospongiae |
-| 40 | *Acropora cervicornis* (Highlight; 382 Beobachter) | 876 | 2516 | native ×28 | Meer | Hexacorallia |
-| 79 | *Astrophyton muricatum* (Highlight; 187 Beobachter) | 497 | 260 | native ×2 | Meer | Ophiuroidea |
+| 9 | *Cyphoma gibbosum* | 2442 | 580 | native ×6 | Meer | Gastropoda |
+| 10 | *Spirobranchus giganteus* | 2326 | 72 | native ×2 | Meer | Polychaeta |
+| 11 | *Elysia crispata* | 2286 | 197 | native ×5 | Meer | Gastropoda |
+| 12 | *Hermodice carunculata* | 2244 | 232 | native ×3 | Meer | Polychaeta |
+| 13 | *Stenorhynchus seticornis* | 1903 | 620 | native ×26 | Meer | Malacostraca |
+| 14 | *Xestospongia muta* | 1760 | 966 | native ×5 | Brack/Meer | Demospongiae |
+| 15 | *Tripneustes ventricosus* | 1681 | 622 | native ×3 | Meer | Echinoidea |
+| 16 | *Stenopus hispidus* | 1565 | 248 | native ×4 | Meer | Malacostraca |
+| 17 | *Sabellastarte magnifica* | 1359 | 51 | native ×3 | Meer | Polychaeta |
+| 18 | *Aplysina fistularis* | 1280 | 140 | native ×6 | Brack/Meer | Demospongiae |
+| 19 | *Palythoa caribaeorum* | 1270 | 1523 | native ×1 | Meer | Hexacorallia |
+| 20 | *Aplysia dactylomela* | 1239 | 68 | native ×5 | Meer | Gastropoda |
+| 21 | *Aiolochroia crassa* | 1068 | 114 | native ×6 | Brack/Meer | Demospongiae |
+| 22 | *Clibanarius tricolor* | 990 | 87 | native ×4 | Meer | Malacostraca |
+| 23 | *Callyspongia plicifera* | 965 | – | native ×4 | Meer | Demospongiae |
+| 24 | *Ancylomenes pedersoni* (Highlight; 335 Beobachter) | 914 | 136 | native ×2 | Meer | Malacostraca |
+| 25 | *Aplysina archeri* | 906 | 72 | native ×2 | Brack/Meer | Demospongiae |
+| 26 | *Isostichopus badionotus* | 887 | 188 | native ×8 | Meer | Holothuroidea |
+| 27 | *Cassiopea andromeda* | 861 | 1 | – | Meer | Scyphozoa |
+| 28 | *Ircinia felix* | 850 | 196 | native ×7 | Brack/Meer | Demospongiae |
+| 29 | *Fasciolaria tulipa* | 831 | 721 | native ×21 | Meer | Gastropoda |
+| 30 | *Bartholomea annulata* | 826 | 118 | native ×2 | Meer | Hexacorallia |
+| 31 | *Niphates digitalis* | 807 | 55 | native ×4 | Brack/Meer | Demospongiae |
+| 32 | *Petrochirus diogenes* | 794 | 185 | native ×1 | Meer | Malacostraca |
+| 33 | *Anamobaea orstedii* | 791 | 4 | native ×2 | Meer | Polychaeta |
+| 34 | *Stichodactyla helianthus* | 783 | 52 | native ×2 | Meer | Hexacorallia |
+| 35 | *Cerithium litteratum* | 757 | 889 | native ×2 | Meer | Gastropoda |
+| 36 | *Eucidaris tribuloides* | 725 | 1073 | native ×2 | Meer | Echinoidea |
+| 37 | *Aplysina cauliformis* | 723 | 173 | native ×3 | Meer | Demospongiae |
+| 38 | *Holothuria mexicana* | 718 | – | native ×4 | Meer | Holothuroidea |
+| 39 | *Bispira brunnea* | 694 | 6 | native ×1 | Meer | Polychaeta |
+| 59 | *Astrophyton muricatum* (Highlight; 187 Beobachter) | 497 | 260 | native ×2 | Meer | Ophiuroidea |
 
 ### Grenzfälle
 
@@ -533,27 +657,27 @@ Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
 |---|---|---|---|---|---|---|---|
-| 28 | *Palythoa caribaeorum* | 1270 | 1523 | native ×1 | Meer | Hexacorallia | ja |
-| 29 | *Aplysia dactylomela* | 1239 | 68 | native ×5 | Meer | Gastropoda | ja |
-| 30 | *Millepora alcicornis* | 1190 | 9704 | native ×4 | Brack/Meer | Hydrozoa | ja |
-| 31 | *Porites porites* | 1180 | 13329 | native ×20 | Meer | Hexacorallia | ja |
-| 32 | *Aiolochroia crassa* | 1068 | 114 | native ×6 | Brack/Meer | Demospongiae | ja |
-| 33 | *Colpophyllia natans* | 1005 | 11954 | native ×5 | Meer | Hexacorallia | ja |
-| 34 | *Clibanarius tricolor* | 990 | 87 | native ×4 | Meer | Malacostraca | ja |
-| 35 | *Callyspongia plicifera* | 965 | – | native ×4 | Meer | Demospongiae | ja |
-| 36 | *Millepora complanata* | 952 | 7558 | native ×3 | Brack/Meer | Hydrozoa | ja |
-| 38 | *Aplysina archeri* | 906 | 72 | native ×2 | Brack/Meer | Demospongiae | ja |
+| 30 | *Bartholomea annulata* | 826 | 118 | native ×2 | Meer | Hexacorallia | ja |
+| 31 | *Niphates digitalis* | 807 | 55 | native ×4 | Brack/Meer | Demospongiae | ja |
+| 32 | *Petrochirus diogenes* | 794 | 185 | native ×1 | Meer | Malacostraca | ja |
+| 33 | *Anamobaea orstedii* | 791 | 4 | native ×2 | Meer | Polychaeta | ja |
+| 34 | *Stichodactyla helianthus* | 783 | 52 | native ×2 | Meer | Hexacorallia | ja |
+| 35 | *Cerithium litteratum* | 757 | 889 | native ×2 | Meer | Gastropoda | ja |
+| 36 | *Eucidaris tribuloides* | 725 | 1073 | native ×2 | Meer | Echinoidea | ja |
+| 37 | *Aplysina cauliformis* | 723 | 173 | native ×3 | Meer | Demospongiae | ja |
+| 38 | *Holothuria mexicana* | 718 | – | native ×4 | Meer | Holothuroidea | ja |
+| 39 | *Bispira brunnea* | 694 | 6 | native ×1 | Meer | Polychaeta | ja |
 | | **Grenze** | | | | | | |
-| 39 | *Isostichopus badionotus* | 887 | 188 | native ×8 | Meer | ? | nein |
-| 41 | *Pseudodiploria clivosa* | 875 | 2787 | native ×6 | Meer | ? | nein |
-| 42 | *Cassiopea andromeda* | 861 | 1 | – | Meer | ? | nein |
-| 43 | *Ircinia felix* | 850 | 196 | native ×7 | Brack/Meer | ? | nein |
-| 44 | *Fasciolaria tulipa* | 831 | 721 | native ×21 | Meer | ? | nein |
-| 45 | *Bartholomea annulata* | 826 | 118 | native ×2 | Meer | ? | nein |
-| 46 | *Niphates digitalis* | 807 | 55 | native ×4 | Brack/Meer | ? | nein |
-| 47 | *Petrochirus diogenes* | 794 | 185 | native ×1 | Meer | ? | nein |
-| 48 | *Anamobaea orstedii* | 791 | 4 | native ×2 | Meer | ? | nein |
-| 49 | *Stichodactyla helianthus* | 783 | 52 | native ×2 | Meer | ? | nein |
+| 40 | *Goniopsis cruentata* | 677 | 13 | native ×16 | Brack/Meer | ? | nein |
+| 41 | *Chiton tuberculatus* | 631 | 60 | native ×4 | Meer | ? | nein |
+| 42 | *Maguimithrax spinosissimus* | 631 | 105 | native ×1 | Meer | ? | nein |
+| 43 | *Verongula rigida* | 611 | 59 | native ×4 | Brack/Meer | ? | nein |
+| 44 | *Nerita fulgurans* | 610 | 421 | native ×3 | Meer | ? | nein |
+| 45 | *Lytechinus variegatus* | 603 | 679 | native ×4 | Brack/Meer | ? | nein |
+| 46 | *Strombus pugilis* | 579 | 891 | native ×21 | Meer | ? | nein |
+| 47 | *Littoraria angulifera* | 575 | 542 | native ×3 | Brack/Meer | ? | nein |
+| 48 | *Panulirus guttatus* | 575 | 49 | native ×21 | Meer | ? | nein |
+| 49 | *Crassostrea virginica* | 572 | 114 | native ×3 | Brack/Meer | ? | nein |
 
 ### Nicht aufgelöste Namen
 

@@ -2,23 +2,23 @@
   "$schema": "../schema/recipe.schema.json",
   "deck": {
     "name": "Karibik & tropischer Westatlantik",
-    "description": "Rifffische, Haie, Rochen, Meeresschildkröten und Kopffüßer der Karibik, der Bahamas, Südfloridas mit den Keys und Bermudas. Vom Golf von Mexiko nur Yucatán (Quintana Roo), die Pazifikküste Mittelamerikas gehört nicht dazu. Level 1 enthält die häufigsten Arten und Highlights wie Walhai und Seepferdchen, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen.",
+    "description": "Rifffische, Haie, Rochen, Meeresschildkröten und Kopffüßer der Karibik, der Bahamas, Südfloridas mit den Keys und Bermudas. Vom Golf von Mexiko nur Yucatán (Quintana Roo), die Pazifikküste Mittelamerikas gehört nicht dazu. Level 1 enthält die häufigsten Arten und Highlights wie Walhai und Seepferdchen, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen.",
     "translations": {
       "de": {
         "name": "Karibik & tropischer Westatlantik",
-        "description": "Rifffische, Haie, Rochen, Meeresschildkröten und Kopffüßer der Karibik, der Bahamas, Südfloridas mit den Keys und Bermudas. Vom Golf von Mexiko nur Yucatán (Quintana Roo), die Pazifikküste Mittelamerikas gehört nicht dazu. Level 1 enthält die häufigsten Arten und Highlights wie Walhai und Seepferdchen, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen."
+        "description": "Rifffische, Haie, Rochen, Meeresschildkröten und Kopffüßer der Karibik, der Bahamas, Südfloridas mit den Keys und Bermudas. Vom Golf von Mexiko nur Yucatán (Quintana Roo), die Pazifikküste Mittelamerikas gehört nicht dazu. Level 1 enthält die häufigsten Arten und Highlights wie Walhai und Seepferdchen, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen."
       },
       "en": {
         "name": "Caribbean & Tropical Western Atlantic",
-        "description": "Reef fish, sharks, rays, sea turtles and cephalopods of the Caribbean, the Bahamas, South Florida with the Keys and Bermuda. Of the Gulf of Mexico only Yucatán (Quintana Roo) is included, and not the Pacific coast of Central America. Level 1 holds the most common species and highlights such as the whale shark and seahorses, Levels 2 and 3 further species by frequency. A further subdeck covers invertebrates and corals."
+        "description": "Reef fish, sharks, rays, sea turtles and cephalopods of the Caribbean, the Bahamas, South Florida with the Keys and Bermuda. Of the Gulf of Mexico only Yucatán (Quintana Roo) is included, and not the Pacific coast of Central America. Level 1 holds the most common species and highlights such as the whale shark and seahorses, Levels 2 and 3 further species by frequency. Further subdecks cover corals, asked by genus, and other invertebrates."
       },
       "fr": {
         "name": "Caraïbes et Atlantique ouest tropical",
-        "description": "Poissons de récif, requins, raies, tortues marines et céphalopodes des Caraïbes, des Bahamas, du sud de la Floride avec les Keys et des Bermudes. Du golfe du Mexique, seul le Yucatán (Quintana Roo) est inclus, la côte pacifique de l'Amérique centrale ne l'est pas. Le niveau 1 réunit les espèces les plus communes et des incontournables comme le requin-baleine et les hippocampes, les niveaux 2 et 3 d'autres espèces par fréquence. Un sous-paquet supplémentaire réunit invertébrés et coraux."
+        "description": "Poissons de récif, requins, raies, tortues marines et céphalopodes des Caraïbes, des Bahamas, du sud de la Floride avec les Keys et des Bermudes. Du golfe du Mexique, seul le Yucatán (Quintana Roo) est inclus, la côte pacifique de l'Amérique centrale ne l'est pas. Le niveau 1 réunit les espèces les plus communes et des incontournables comme le requin-baleine et les hippocampes, les niveaux 2 et 3 d'autres espèces par fréquence. Des sous-paquets supplémentaires réunissent les coraux, demandés par genre, et d'autres invertébrés."
       },
       "es": {
         "name": "Caribe y Atlántico occidental tropical",
-        "description": "Peces de arrecife, tiburones, rayas, tortugas marinas y cefalópodos del Caribe, las Bahamas, el sur de Florida con los Cayos y las Bermudas. Del golfo de México solo se incluye Yucatán (Quintana Roo), y no la costa pacífica de Centroamérica. El nivel 1 reúne las especies más comunes y joyas como el tiburón ballena y los caballitos de mar, los niveles 2 y 3 otras especies por frecuencia. Un submazo adicional reúne invertebrados y corales."
+        "description": "Peces de arrecife, tiburones, rayas, tortugas marinas y cefalópodos del Caribe, las Bahamas, el sur de Florida con los Cayos y las Bermudas. Del golfo de México solo se incluye Yucatán (Quintana Roo), y no la costa pacífica de Centroamérica. El nivel 1 reúne las especies más comunes y joyas como el tiburón ballena y los caballitos de mar, los niveles 2 y 3 otras especies por frecuencia. Otros submazos reúnen los corales, preguntados por género, y otros invertebrados."
       }
     },
     "learningMode": "family",
@@ -99,13 +99,36 @@
   ],
   "extraSubdecks": [
     {
-      "id": "invertebrates",
-      "name": "Wirbellose & Korallen",
+      "id": "corals",
+      "name": "Korallen",
       "translations": {
-        "de": { "name": "Wirbellose & Korallen" },
-        "en": { "name": "Invertebrates & Corals" },
-        "fr": { "name": "Invertébrés et coraux" },
-        "es": { "name": "Invertebrados y corales" }
+        "de": { "name": "Korallen" },
+        "en": { "name": "Corals" },
+        "fr": { "name": "Coraux" },
+        "es": { "name": "Corales" }
+      },
+      "taxa": {
+        "inat": [47532, 89967],
+        "obis": [1363, 205902]
+      },
+      "size": 40,
+      "filters": { "minLengthCm": 0, "minCount": 20 },
+      "learningMode": "genus",
+      "highlights": [
+        {
+          "name": "Acropora cervicornis",
+          "reason": "Die Hirschgeweihkoralle baute einst die Flachriffe der Karibik und ist heute vom Aussterben bedroht; sie wird in Riffgärten nachgezüchtet."
+        }
+      ]
+    },
+    {
+      "id": "invertebrates",
+      "name": "Wirbellose",
+      "translations": {
+        "de": { "name": "Wirbellose" },
+        "en": { "name": "Invertebrates" },
+        "fr": { "name": "Invertébrés" },
+        "es": { "name": "Invertebrados" }
       },
       "taxa": {
         "inat": [47534, 47114, 47584, 47429, 85493, 47549, 48824, 130868, 52318, 47490],
@@ -114,10 +137,6 @@
       "size": 40,
       "filters": { "minLengthCm": 0 },
       "highlights": [
-        {
-          "name": "Acropora cervicornis",
-          "reason": "Die Hirschgeweihkoralle baute einst die Flachriffe der Karibik und ist heute vom Aussterben bedroht; sie wird in Riffgärten nachgezüchtet."
-        },
         {
           "name": "Ancylomenes pedersoni",
           "reason": "Die Pederson-Putzergarnele betreibt in Anemonen Putzerstationen, an denen Fische Schlange stehen."
