@@ -2,23 +2,23 @@
   "$schema": "../schema/recipe.schema.json",
   "deck": {
     "name": "Thailand & Andamanensee",
-    "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Andamanensee: Thailands Westküste von Ranong bis Satun mit Similan- und Surin-Inseln, die Mergui-Inseln (Tanintharyi, Myanmar) sowie die Andamanen und Nikobaren; ohne Golf von Thailand. Level 1 enthält die häufigsten Arten und Highlights wie Walhai, Riesenmanta und Zebrahai, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen.",
+    "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Andamanensee: Thailands Westküste von Ranong bis Satun mit Similan- und Surin-Inseln, die Mergui-Inseln (Tanintharyi, Myanmar) sowie die Andamanen und Nikobaren; ohne Golf von Thailand. Level 1 enthält die häufigsten Arten und Highlights wie Walhai, Riesenmanta und Zebrahai, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen.",
     "translations": {
       "de": {
         "name": "Thailand & Andamanensee",
-        "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Andamanensee: Thailands Westküste von Ranong bis Satun mit Similan- und Surin-Inseln, die Mergui-Inseln (Tanintharyi, Myanmar) sowie die Andamanen und Nikobaren; ohne Golf von Thailand. Level 1 enthält die häufigsten Arten und Highlights wie Walhai, Riesenmanta und Zebrahai, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommt ein Subdeck mit Wirbellosen und Korallen."
+        "description": "Rifffische, Haie, Rochen, Meeresschildkröten, Kopffüßer und Meeressäuger der Andamanensee: Thailands Westküste von Ranong bis Satun mit Similan- und Surin-Inseln, die Mergui-Inseln (Tanintharyi, Myanmar) sowie die Andamanen und Nikobaren; ohne Golf von Thailand. Level 1 enthält die häufigsten Arten und Highlights wie Walhai, Riesenmanta und Zebrahai, Level 2 und 3 weitere Arten nach Häufigkeit. Dazu kommen ein Subdeck mit Korallen, abgefragt nach Gattung, und eines mit weiteren Wirbellosen."
       },
       "en": {
         "name": "Thailand & Andaman Sea",
-        "description": "Reef fish, sharks, rays, sea turtles, cephalopods and marine mammals of the Andaman Sea: Thailand's west coast from Ranong to Satun with the Similan and Surin Islands, the Mergui Archipelago (Tanintharyi, Myanmar) and the Andaman and Nicobar Islands; not the Gulf of Thailand. Level 1 holds the most common species and highlights such as the whale shark, giant manta and zebra shark, Levels 2 and 3 further species by frequency. A further subdeck covers invertebrates and corals."
+        "description": "Reef fish, sharks, rays, sea turtles, cephalopods and marine mammals of the Andaman Sea: Thailand's west coast from Ranong to Satun with the Similan and Surin Islands, the Mergui Archipelago (Tanintharyi, Myanmar) and the Andaman and Nicobar Islands; not the Gulf of Thailand. Level 1 holds the most common species and highlights such as the whale shark, giant manta and zebra shark, Levels 2 and 3 further species by frequency. Further subdecks cover corals, asked by genus, and other invertebrates."
       },
       "fr": {
         "name": "Thaïlande et mer d'Andaman",
-        "description": "Poissons de récif, requins, raies, tortues marines, céphalopodes et mammifères marins de la mer d'Andaman : la côte ouest de la Thaïlande, de Ranong à Satun, avec les îles Similan et Surin, l'archipel de Mergui (Tanintharyi, Birmanie) et les îles Andaman-et-Nicobar ; sans le golfe de Thaïlande. Le niveau 1 réunit les espèces les plus communes et des incontournables comme le requin-baleine, la raie manta géante et le requin-zèbre, les niveaux 2 et 3 d'autres espèces par fréquence. Un sous-paquet supplémentaire réunit invertébrés et coraux."
+        "description": "Poissons de récif, requins, raies, tortues marines, céphalopodes et mammifères marins de la mer d'Andaman : la côte ouest de la Thaïlande, de Ranong à Satun, avec les îles Similan et Surin, l'archipel de Mergui (Tanintharyi, Birmanie) et les îles Andaman-et-Nicobar ; sans le golfe de Thaïlande. Le niveau 1 réunit les espèces les plus communes et des incontournables comme le requin-baleine, la raie manta géante et le requin-zèbre, les niveaux 2 et 3 d'autres espèces par fréquence. Des sous-paquets supplémentaires réunissent les coraux, demandés par genre, et d'autres invertébrés."
       },
       "es": {
         "name": "Tailandia y mar de Andamán",
-        "description": "Peces de arrecife, tiburones, rayas, tortugas marinas, cefalópodos y mamíferos marinos del mar de Andamán: la costa occidental de Tailandia, de Ranong a Satun, con las islas Similan y Surin, el archipiélago de Mergui (Tanintharyi, Myanmar) y las islas Andamán y Nicobar; sin el golfo de Tailandia. El nivel 1 reúne las especies más comunes y joyas como el tiburón ballena, la manta gigante y el tiburón cebra, los niveles 2 y 3 otras especies por frecuencia. Un submazo adicional reúne invertebrados y corales."
+        "description": "Peces de arrecife, tiburones, rayas, tortugas marinas, cefalópodos y mamíferos marinos del mar de Andamán: la costa occidental de Tailandia, de Ranong a Satun, con las islas Similan y Surin, el archipiélago de Mergui (Tanintharyi, Myanmar) y las islas Andamán y Nicobar; sin el golfo de Tailandia. El nivel 1 reúne las especies más comunes y joyas como el tiburón ballena, la manta gigante y el tiburón cebra, los niveles 2 y 3 otras especies por frecuencia. Otros submazos reúnen los corales, preguntados por género, y otros invertebrados."
       }
     },
     "learningMode": "family",
@@ -96,13 +96,30 @@
   ],
   "extraSubdecks": [
     {
-      "id": "invertebrates",
-      "name": "Wirbellose & Korallen",
+      "id": "corals",
+      "name": "Korallen",
       "translations": {
-        "de": { "name": "Wirbellose & Korallen" },
-        "en": { "name": "Invertebrates & Corals" },
-        "fr": { "name": "Invertébrés et coraux" },
-        "es": { "name": "Invertebrados y corales" }
+        "de": { "name": "Korallen" },
+        "en": { "name": "Corals" },
+        "fr": { "name": "Coraux" },
+        "es": { "name": "Corales" }
+      },
+      "taxa": {
+        "inat": [47532, 89967],
+        "obis": [1363, 205902]
+      },
+      "size": 40,
+      "filters": { "minLengthCm": 0, "minCount": 20 },
+      "learningMode": "genus"
+    },
+    {
+      "id": "invertebrates",
+      "name": "Wirbellose",
+      "translations": {
+        "de": { "name": "Wirbellose" },
+        "en": { "name": "Invertebrates" },
+        "fr": { "name": "Invertébrés" },
+        "es": { "name": "Invertebrados" }
       },
       "taxa": {
         "inat": [47534, 47114, 47584, 47429, 85493, 47549, 48824, 130868, 52318, 47490],
@@ -121,6 +138,10 @@
         }
       ],
       "exclude": [
+        {
+          "name": "Tonna dolium",
+          "reason": "Fast nur als leere Schale am Strand beobachtet (iNaturalist: 12 von 15 Beobachtungen mit Angabe „tot“)."
+        },
         {
           "name": "Coenobita rugosus",
           "reason": "Landeinsiedlerkrebs, lebt an Land und geht nur zur Eiablage ans Meer."

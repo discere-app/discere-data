@@ -361,8 +361,90 @@ Je 10 Arten vor und nach jeder Level-Grenze, in der Reihenfolge, in der die Leve
 Das Rezept nennt keinen Führer.
 ## Änderungen gegenüber dem bestehenden Deck
 
-- neu: 4: *Hemitaurichthys zoster*, *Lutjanus monostigma*, *Pygoplites diacanthus*, *Rhynchocinetes durbanensis*
-- entfallen: 4: *Hippocampus histrix*, *Istiblennius dussumieri*, *Porpita porpita*, *Terapon jarbua*
+- neu: 1: *Phyllidia ocellata*
+- entfallen: 1: *Tonna dolium*
+
+## Subdeck `corals` (10)
+
+Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arten, die schon in einem Level oder einem früheren Subdeck stehen, bleiben draußen; die Führer werden nicht abgeglichen.
+
+- iNaturalist: 136 Taxa (Seiten: 1)
+- OBIS: 436 Arten mit Nachweisen außer iNaturalist
+- ausgeschlossen: 123
+  - zu wenige Nachweise: 123
+
+### iNaturalist-Namen zugeordnet
+
+Keine (`recipes/inat_names.json`).
+
+### Von Hand ausgeschlossen
+
+| Art | iNat | Grund |
+|---|---|---|
+
+### Highlights
+
+Das Rezept nennt keine.
+
+### Prüfung
+
+- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 10/10 (100 %)
+- Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
+- Arten ohne Volksnamen `de` in der Referenz-DB: 7/10 (70 %)
+- Arten ohne Volksnamen `en` in der Referenz-DB: 0/10 (0 %)
+- Familien ohne Volksnamen `de`: 8/8 (100 %): *Dendrophylliidae*, *Euphylliidae*, *Faviidae*, *Fungiidae*, *Lobophylliidae*, *Oculinidae*, *Plerogyridae*, *Pocilloporidae*
+- Familien ohne Volksnamen `en`: 8/8 (100 %): *Dendrophylliidae*, *Euphylliidae*, *Faviidae*, *Fungiidae*, *Lobophylliidae*, *Oculinidae*, *Plerogyridae*, *Pocilloporidae*
+
+Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
+
+**Arten ohne zweite, unabhängige Quelle:**
+
+Keine.
+
+**Eine Art unter zwei Einträgen?** Deck-Arten mit gleichem Volksnamen oder gemeinsamem wissenschaftlichem Namen:
+
+- gleicher Volksname `en` „Bubble coral“: *Plerogyra sinuosa*, *Physogyra lichtensteini*
+
+### Arten
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse |
+|---|---|---|---|---|---|---|
+| 1 | *Diploastrea heliopora* | 76 | 16 | – | Meer | Hexacorallia |
+| 2 | *Plerogyra sinuosa* | 59 | 10 | native ×2 | Meer | Hexacorallia |
+| 3 | *Galaxea fascicularis* | 57 | 14 | native ×1 | Meer | Hexacorallia |
+| 4 | *Tubastraea micranthus* | 39 | 13 | – | Meer | Hexacorallia |
+| 5 | *Physogyra lichtensteini* | 38 | 4 | native ×2 | Meer | Hexacorallia |
+| 6 | *Lobophyllia rowleyensis* | 27 | – | native ×2 | Meer | Hexacorallia |
+| 7 | *Fimbriaphyllia ancora* | 26 | 2 | native ×1 | Meer | Hexacorallia |
+| 8 | *Herpolitha limax* | 25 | 22 | – | Meer | Hexacorallia |
+| 9 | *Pocillopora damicornis* | 25 | 17 | native ×2 | Meer | Hexacorallia |
+| 10 | *Fungia fungites* | 22 | 19 | native ×1 | Meer | Hexacorallia |
+
+### Grenzfälle
+
+Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
+|---|---|---|---|---|---|---|---|
+| 1 | *Diploastrea heliopora* | 76 | 16 | – | Meer | Hexacorallia | ja |
+| 2 | *Plerogyra sinuosa* | 59 | 10 | native ×2 | Meer | Hexacorallia | ja |
+| 3 | *Galaxea fascicularis* | 57 | 14 | native ×1 | Meer | Hexacorallia | ja |
+| 4 | *Tubastraea micranthus* | 39 | 13 | – | Meer | Hexacorallia | ja |
+| 5 | *Physogyra lichtensteini* | 38 | 4 | native ×2 | Meer | Hexacorallia | ja |
+| 6 | *Lobophyllia rowleyensis* | 27 | – | native ×2 | Meer | Hexacorallia | ja |
+| 7 | *Fimbriaphyllia ancora* | 26 | 2 | native ×1 | Meer | Hexacorallia | ja |
+| 8 | *Herpolitha limax* | 25 | 22 | – | Meer | Hexacorallia | ja |
+| 9 | *Pocillopora damicornis* | 25 | 17 | native ×2 | Meer | Hexacorallia | ja |
+| 10 | *Fungia fungites* | 22 | 19 | native ×1 | Meer | Hexacorallia | ja |
+| | **Grenze** | | | | | | |
+
+### Nicht aufgelöste Namen
+
+<details><summary>3 Namen</summary>
+
+*Plesiastrea peroni* (4), *Favites valenciennesi* (2), *Platygyra* (2)
+
+</details>
 
 ## Subdeck `invertebrates` (40)
 
@@ -370,9 +452,10 @@ Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arte
 
 - iNaturalist: 1235 Taxa (Seiten: 3)
 - OBIS: 5662 Arten mit Nachweisen außer iNaturalist
-- ausgeschlossen: 616
+- ausgeschlossen: 627
   - zu wenige Nachweise: 589
-  - von Hand ausgeschlossen: 17
+  - von Hand ausgeschlossen: 18
+  - schon in einem anderen Subdeck: 10
   - kein Meeresfisch: 9
   - nur tiefer als die Tauchgrenze: 1
 
@@ -399,6 +482,7 @@ Keine (`recipes/inat_names.json`).
 | *Episesarma versicolor* | 53 | Mangrovenkrabbe, lebt im Wurzelwerk und Schlick über dem Wasser. |
 | *Porpita porpita* | 52 | Treibt an der Oberfläche der Hochsee und wird vor allem angespült am Strand beobachtet, keine Begegnung am Riff. |
 | *Cardisoma carnifex* | 44 | Landkrabbe, lebt an Land und geht nur zum Laichen ans Meer. |
+| *Tonna dolium* | 44 | Fast nur als leere Schale am Strand beobachtet (iNaturalist: 12 von 15 Beobachtungen mit Angabe „tot“). |
 | *Portunus sanguinolentus* | 39 | Schwimmkrabbe der Lagunen und Flussmündungen, vor allem als Fang auf Märkten beobachtet. |
 | *Hecuba scortum* | 31 | Fast nur als leere Schale am Strand beobachtet (iNaturalist: 5 von 5 Beobachtungen mit Angabe „tot“). |
 
@@ -406,17 +490,17 @@ Keine (`recipes/inat_names.json`).
 
 | Highlight | Begründung | Rang | Belege | Status |
 |---|---|---|---|---|
-| *Odontodactylus scyllarus* | Der Pfauenfangschreckenkrebs schlägt mit seinen Keulen so schnell zu, dass Wasser verdampft; Taucher suchen ihn gezielt. | 46 | Reihenfolge-Quelle, Verbreitung | invertebrates |
-| *Hymenocera picta* | Die Harlekingarnele frisst nur Seesterne und ist einer der begehrtesten Funde für Unterwasserfotografen. | 150 | Reihenfolge-Quelle, OBIS | invertebrates |
+| *Odontodactylus scyllarus* | Der Pfauenfangschreckenkrebs schlägt mit seinen Keulen so schnell zu, dass Wasser verdampft; Taucher suchen ihn gezielt. | 42 | Reihenfolge-Quelle, Verbreitung | invertebrates |
+| *Hymenocera picta* | Die Harlekingarnele frisst nur Seesterne und ist einer der begehrtesten Funde für Unterwasserfotografen. | 139 | Reihenfolge-Quelle, OBIS | invertebrates |
 
 ### Prüfung
 
 - Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 38/40 (95 %)
 - Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
-- Arten ohne Volksnamen `de` in der Referenz-DB: 25/40 (62 %)
+- Arten ohne Volksnamen `de` in der Referenz-DB: 23/40 (58 %)
 - Arten ohne Volksnamen `en` in der Referenz-DB: 2/40 (5 %)
-- Familien ohne Volksnamen `de`: 27/27 (100 %): *Acanthasteridae*, *Archasteridae*, *Cardiidae*, *Chromodorididae*, *Diadematidae*, *Diogenidae*, *Echinometridae*, *Facelinidae*, *Faviidae*, *Gonodactylidae*, *Holothuriidae*, *Oculinidae*, *Odontodactylidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Palaemonidae*, *Palinuridae*, *Pectinidae*, *Petrosiidae*, *Phyllidiidae*, *Plakobranchidae*, *Plerogyridae*, *Porcellanidae*, *Rhynchocinetidae*, *Stenopodidae*, *Stichopodidae*
-- Familien ohne Volksnamen `en`: 15/27 (56 %): *Archasteridae*, *Chromodorididae*, *Diadematidae*, *Echinometridae*, *Facelinidae*, *Faviidae*, *Oculinidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Petrosiidae*, *Phyllidiidae*, *Plakobranchidae*, *Plerogyridae*, *Stichopodidae*
+- Familien ohne Volksnamen `de`: 25/25 (100 %): *Acanthasteridae*, *Archasteridae*, *Cardiidae*, *Chromodorididae*, *Diadematidae*, *Diogenidae*, *Echinometridae*, *Facelinidae*, *Gonodactylidae*, *Holothuriidae*, *Odontodactylidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Palaemonidae*, *Palinuridae*, *Pectinidae*, *Petrosiidae*, *Phyllidiidae*, *Plakobranchidae*, *Porcellanidae*, *Rhynchocinetidae*, *Stenopodidae*, *Stichopodidae*, *Synaptidae*
+- Familien ohne Volksnamen `en`: 13/25 (52 %): *Archasteridae*, *Chromodorididae*, *Diadematidae*, *Echinometridae*, *Facelinidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Petrosiidae*, *Phyllidiidae*, *Plakobranchidae*, *Stichopodidae*, *Synaptidae*
 
 Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
 
@@ -452,27 +536,27 @@ Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App N
 | 17 | *Tridacna squamosa* | 90 | 10 | native ×2 | Meer | Bivalvia |
 | 18 | *Stichopus chloronotus* | 85 | 5 | native ×2 | Meer | Holothuroidea |
 | 19 | *Hypselodoris pulchella* | 81 | 42 | native ×1 | Meer | Gastropoda |
-| 20 | *Diploastrea heliopora* | 73 | 16 | – | Meer | Hexacorallia |
-| 21 | *Actinopyga mauritiana* | 65 | 4 | native ×2 | Meer | Holothuroidea |
-| 22 | *Ophiocoma scolopendrina* | 63 | 11 | – | Meer | Ophiuroidea |
-| 23 | *Pedum spondyloideum* | 59 | 5 | – | Meer | Bivalvia |
-| 24 | *Phyllidiella nigra* | 59 | 15 | native ×1 | Meer | Gastropoda |
-| 25 | *Plerogyra sinuosa* | 58 | 10 | native ×2 | Meer | Hexacorallia |
-| 26 | *Stenopus hispidus* | 58 | – | – | Meer | Malacostraca |
-| 27 | *Galaxea fascicularis* | 57 | 14 | native ×1 | Meer | Hexacorallia |
-| 28 | *Neopetrolisthes maculatus* | 55 | – | – | Meer | Malacostraca |
-| 29 | *Phyllidiella zeylanica* | 54 | 46 | native ×1 | Meer | Gastropoda |
-| 30 | *Goniobranchus annulatus* | 53 | 28 | – | Meer | Gastropoda |
-| 31 | *Protoreaster nodosus* | 53 | 6 | native ×1 | Meer | Asteroidea |
-| 32 | *Dardanus megistos* | 52 | 1 | native ×2 | Meer | Malacostraca |
-| 33 | *Echinometra mathaei* | 52 | 7 | – | Meer | Echinoidea |
-| 34 | *Phyllidia elegans* | 50 | 20 | – | Meer | Gastropoda |
-| 35 | *Phyllidia coelestis* | 49 | 13 | – | Meer | Gastropoda |
-| 36 | *Goniobranchus geminus* | 47 | 33 | – | Meer | Gastropoda |
-| 37 | *Gonodactylus chiragra* | 44 | 1 | native ×1 | Meer | Malacostraca |
-| 38 | *Rhynchocinetes durbanensis* | 44 | 4 | – | Meer | Malacostraca |
-| 46 | *Odontodactylus scyllarus* (Highlight; 33 Beobachter) | 39 | – | native ×1 | Meer | Malacostraca |
-| 150 | *Hymenocera picta* (Highlight; 11 Beobachter) | 13 | 4 | – | Meer | Malacostraca |
+| 20 | *Actinopyga mauritiana* | 65 | 4 | native ×2 | Meer | Holothuroidea |
+| 21 | *Ophiocoma scolopendrina* | 63 | 11 | – | Meer | Ophiuroidea |
+| 22 | *Pedum spondyloideum* | 59 | 5 | – | Meer | Bivalvia |
+| 23 | *Phyllidiella nigra* | 59 | 15 | native ×1 | Meer | Gastropoda |
+| 24 | *Stenopus hispidus* | 58 | – | – | Meer | Malacostraca |
+| 25 | *Neopetrolisthes maculatus* | 55 | – | – | Meer | Malacostraca |
+| 26 | *Phyllidiella zeylanica* | 54 | 46 | native ×1 | Meer | Gastropoda |
+| 27 | *Goniobranchus annulatus* | 53 | 28 | – | Meer | Gastropoda |
+| 28 | *Protoreaster nodosus* | 53 | 6 | native ×1 | Meer | Asteroidea |
+| 29 | *Dardanus megistos* | 52 | 1 | native ×2 | Meer | Malacostraca |
+| 30 | *Echinometra mathaei* | 52 | 7 | – | Meer | Echinoidea |
+| 31 | *Phyllidia elegans* | 50 | 20 | – | Meer | Gastropoda |
+| 32 | *Phyllidia coelestis* | 49 | 13 | – | Meer | Gastropoda |
+| 33 | *Goniobranchus geminus* | 47 | 33 | – | Meer | Gastropoda |
+| 34 | *Gonodactylus chiragra* | 44 | 1 | native ×1 | Meer | Malacostraca |
+| 35 | *Rhynchocinetes durbanensis* | 44 | 4 | – | Meer | Malacostraca |
+| 36 | *Dardanus lagopodes* | 43 | – | native ×1 | Meer | Malacostraca |
+| 37 | *Synapta maculata* | 42 | 1 | – | Meer | Holothuroidea |
+| 38 | *Phyllidia ocellata* | 41 | 47 | native ×1 | Meer | Gastropoda |
+| 42 | *Odontodactylus scyllarus* (Highlight; 33 Beobachter) | 39 | – | native ×1 | Meer | Malacostraca |
+| 139 | *Hymenocera picta* (Highlight; 11 Beobachter) | 13 | 4 | – | Meer | Malacostraca |
 
 ### Grenzfälle
 
@@ -480,27 +564,27 @@ Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
 |---|---|---|---|---|---|---|---|
-| 29 | *Phyllidiella zeylanica* | 54 | 46 | native ×1 | Meer | Gastropoda | ja |
-| 30 | *Goniobranchus annulatus* | 53 | 28 | – | Meer | Gastropoda | ja |
-| 31 | *Protoreaster nodosus* | 53 | 6 | native ×1 | Meer | Asteroidea | ja |
-| 32 | *Dardanus megistos* | 52 | 1 | native ×2 | Meer | Malacostraca | ja |
-| 33 | *Echinometra mathaei* | 52 | 7 | – | Meer | Echinoidea | ja |
-| 34 | *Phyllidia elegans* | 50 | 20 | – | Meer | Gastropoda | ja |
-| 35 | *Phyllidia coelestis* | 49 | 13 | – | Meer | Gastropoda | ja |
-| 36 | *Goniobranchus geminus* | 47 | 33 | – | Meer | Gastropoda | ja |
-| 37 | *Gonodactylus chiragra* | 44 | 1 | native ×1 | Meer | Malacostraca | ja |
-| 38 | *Rhynchocinetes durbanensis* | 44 | 4 | – | Meer | Malacostraca | ja |
+| 29 | *Dardanus megistos* | 52 | 1 | native ×2 | Meer | Malacostraca | ja |
+| 30 | *Echinometra mathaei* | 52 | 7 | – | Meer | Echinoidea | ja |
+| 31 | *Phyllidia elegans* | 50 | 20 | – | Meer | Gastropoda | ja |
+| 32 | *Phyllidia coelestis* | 49 | 13 | – | Meer | Gastropoda | ja |
+| 33 | *Goniobranchus geminus* | 47 | 33 | – | Meer | Gastropoda | ja |
+| 34 | *Gonodactylus chiragra* | 44 | 1 | native ×1 | Meer | Malacostraca | ja |
+| 35 | *Rhynchocinetes durbanensis* | 44 | 4 | – | Meer | Malacostraca | ja |
+| 36 | *Dardanus lagopodes* | 43 | – | native ×1 | Meer | Malacostraca | ja |
+| 37 | *Synapta maculata* | 42 | 1 | – | Meer | Holothuroidea | ja |
+| 38 | *Phyllidia ocellata* | 41 | 47 | native ×1 | Meer | Gastropoda | ja |
 | | **Grenze** | | | | | | |
-| 39 | *Tonna dolium* | 44 | 7 | native ×2 | Meer | ? | nein |
-| 40 | *Dardanus lagopodes* | 43 | – | native ×1 | Meer | ? | nein |
-| 41 | *Synapta maculata* | 42 | 1 | – | Meer | ? | nein |
-| 42 | *Phyllidia ocellata* | 41 | 47 | native ×1 | Meer | ? | nein |
-| 43 | *Thelenota ananas* | 41 | 1 | native ×2 | Meer | ? | nein |
-| 44 | *Stylissa massa* | 40 | 5 | native ×1 | Meer | ? | nein |
-| 45 | *Mauritia arabica* | 39 | 31 | native ×2 | Meer | ? | nein |
-| 47 | *Tubastraea micranthus* | 39 | 13 | – | Meer | ? | nein |
-| 48 | *Spondylus varius* | 38 | – | – | Meer | ? | nein |
-| 49 | *Versuriga anadyomene* | 38 | 1 | native ×1 | Meer | ? | nein |
+| 39 | *Thelenota ananas* | 41 | 1 | native ×2 | Meer | ? | nein |
+| 40 | *Stylissa massa* | 40 | 5 | native ×1 | Meer | ? | nein |
+| 41 | *Mauritia arabica* | 39 | 31 | native ×2 | Meer | ? | nein |
+| 43 | *Spondylus varius* | 38 | – | – | Meer | ? | nein |
+| 44 | *Versuriga anadyomene* | 38 | 1 | native ×1 | Meer | ? | nein |
+| 45 | *Calappa hepatica* | 37 | 2 | native ×2 | Meer | ? | nein |
+| 46 | *Comaster schlegelii* | 37 | 3 | – | Meer | ? | nein |
+| 47 | *Choriaster granulatus* | 35 | 2 | – | Meer | ? | nein |
+| 48 | *Gymnodoris striata* | 34 | 1 | – | Meer | ? | nein |
+| 49 | *Cypraea tigris* | 33 | 14 | native ×2 | Meer | ? | nein |
 
 ### Nicht aufgelöste Namen
 

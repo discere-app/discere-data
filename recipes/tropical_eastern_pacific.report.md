@@ -440,8 +440,85 @@ Je 10 Arten vor und nach jeder Level-Grenze, in der Reihenfolge, in der die Leve
 
 ## Änderungen gegenüber dem bestehenden Deck
 
-- neu: 1: *Physalia utriculus*
-- entfallen: 1: *Holothuria inornata*
+- neu: 1: *Palythoa mutuki*
+- entfallen: 1: *Glycymeris gigantea*
+
+## Subdeck `corals` (9)
+
+Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arten, die schon in einem Level oder einem früheren Subdeck stehen, bleiben draußen; die Führer werden nicht abgeglichen.
+
+- iNaturalist: 36 Taxa (Seiten: 1)
+- OBIS: 97 Arten mit Nachweisen außer iNaturalist
+- ausgeschlossen: 28
+  - zu wenige Nachweise: 28
+
+### iNaturalist-Namen zugeordnet
+
+Keine (`recipes/inat_names.json`).
+
+### Von Hand ausgeschlossen
+
+| Art | iNat | Grund |
+|---|---|---|
+
+### Highlights
+
+| Highlight | Begründung | Rang | Belege | Status |
+|---|---|---|---|---|
+| *Pocillopora damicornis* | Die Blumenkohlkoralle baut die meisten der wenigen Korallenriffe des Ostpazifiks, etwa vor Panama und der Kokosinsel. | – | Reihenfolge-Quelle, OBIS | corals |
+| *Pavona gigantea* | Die Riesen-Pavona bildet im Ostpazifik meterhohe Korallenstöcke, die Taucher an Panamas und Costa Ricas Riffen sehen. | 2 | Reihenfolge-Quelle, OBIS, Verbreitung | corals |
+
+### Prüfung
+
+- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 8/9 (89 %)
+- Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
+- Arten ohne Volksnamen `de` in der Referenz-DB: 9/9 (100 %)
+- Arten ohne Volksnamen `en` in der Referenz-DB: 0/9 (0 %)
+- Familien ohne Volksnamen `de`: 4/4 (100 %): *Agariciidae*, *Dendrophylliidae*, *Pocilloporidae*, *Poritidae*
+- Familien ohne Volksnamen `en`: 4/4 (100 %): *Agariciidae*, *Dendrophylliidae*, *Pocilloporidae*, *Poritidae*
+
+Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
+
+**Arten ohne zweite, unabhängige Quelle:**
+
+- *Pavona duerdeni*: Reihenfolge-Quelle
+
+**Eine Art unter zwei Einträgen?** Deck-Arten mit gleichem Volksnamen oder gemeinsamem wissenschaftlichem Namen:
+
+Keine.
+
+### Arten
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse |
+|---|---|---|---|---|---|---|
+| 1 | *Tubastraea coccinea* | 409 | 603 | native ×1 | Meer | Hexacorallia |
+| 2 | *Pavona gigantea* (Highlight; 71 Beobachter) | 141 | 592 | native ×2 | Meer | Hexacorallia |
+| 3 | *Porites lobata* | 64 | 2124 | native ×1 | Meer | Hexacorallia |
+| 4 | *Pavona duerdeni* | 42 | – | – | Meer | Hexacorallia |
+| 5 | *Porites panamensis* | 36 | 19 | – | Meer | Hexacorallia |
+| 6 | *Pavona varians* | 25 | 227 | native ×1 | Meer | Hexacorallia |
+| 7 | *Gardineroseris planulata* | 23 | 98 | native ×1 | Meer | Hexacorallia |
+| 8 | *Tubastraea tagusensis* | 22 | 13 | native ×1 | Meer | Hexacorallia |
+| – | *Pocillopora damicornis* (Highlight; 14 Beobachter) | 19 | 93 | – | Meer | Hexacorallia |
+
+### Grenzfälle
+
+Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
+|---|---|---|---|---|---|---|---|
+| 1 | *Tubastraea coccinea* | 409 | 603 | native ×1 | Meer | Hexacorallia | ja |
+| 3 | *Porites lobata* | 64 | 2124 | native ×1 | Meer | Hexacorallia | ja |
+| 4 | *Pavona duerdeni* | 42 | – | – | Meer | Hexacorallia | ja |
+| 5 | *Porites panamensis* | 36 | 19 | – | Meer | Hexacorallia | ja |
+| 6 | *Pavona varians* | 25 | 227 | native ×1 | Meer | Hexacorallia | ja |
+| 7 | *Gardineroseris planulata* | 23 | 98 | native ×1 | Meer | Hexacorallia | ja |
+| 8 | *Tubastraea tagusensis* | 22 | 13 | native ×1 | Meer | Hexacorallia | ja |
+| | **Grenze** | | | | | | |
+
+### Nicht aufgelöste Namen
+
+Keine.
 
 ## Subdeck `invertebrates` (40)
 
@@ -449,10 +526,11 @@ Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arte
 
 - iNaturalist: 1705 Taxa (Seiten: 4)
 - OBIS: 6205 Arten mit Nachweisen außer iNaturalist
-- ausgeschlossen: 491
+- ausgeschlossen: 501
   - zu wenige Nachweise: 436
-  - von Hand ausgeschlossen: 29
+  - von Hand ausgeschlossen: 30
   - kein Meeresfisch: 21
+  - schon in einem anderen Subdeck: 9
   - nur tiefer als die Tauchgrenze: 5
 
 ### iNaturalist-Namen zugeordnet
@@ -492,29 +570,28 @@ Keine (`recipes/inat_names.json`).
 | *Chiton articulatus* | 128 | Käferschnecke der Felsküste, sitzt in der Gezeitenzone über dem Wasser. |
 | *Clibanarius digueti* | 122 | Einsiedlerkrebs der Gezeitentümpel an der Felsküste. |
 | *Lepas anserifera* | 119 | Entenmuschel auf Treibgut, wird vor allem angespült am Strand beobachtet. |
+| *Glycymeris gigantea* | 114 | Fast nur als leere Schale am Strand beobachtet (iNaturalist: 17 von 18 Beobachtungen mit Angabe „tot“). |
 
 ### Highlights
 
 | Highlight | Begründung | Rang | Belege | Status |
 |---|---|---|---|---|
-| *Hymenocera picta* | Die Harlekingarnele frisst nur Seesterne und ist einer der begehrtesten Funde für Unterwasserfotografen. | 141 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
-| *Pocillopora damicornis* | Die Blumenkohlkoralle baut die meisten der wenigen Korallenriffe des Ostpazifiks, etwa vor Panama und der Kokosinsel. | 228 | Reihenfolge-Quelle, OBIS | invertebrates |
-| *Pavona gigantea* | Die Riesen-Pavona bildet im Ostpazifik meterhohe Korallenstöcke, die Taucher an Panamas und Costa Ricas Riffen sehen. | 34 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
+| *Hymenocera picta* | Die Harlekingarnele frisst nur Seesterne und ist einer der begehrtesten Funde für Unterwasserfotografen. | 135 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
 
 ### Prüfung
 
-- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 40/40 (100 %)
+- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 39/40 (98 %)
 - Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 1: *Tambja mullineri*
 - Arten ohne Volksnamen `de` in der Referenz-DB: 32/40 (80 %)
-- Arten ohne Volksnamen `en` in der Referenz-DB: 13/40 (32 %)
-- Familien ohne Volksnamen `de`: 32/32 (100 %): *Acanthasteridae*, *Aeolidiidae*, *Agariciidae*, *Aplysiidae*, *Cidaridae*, *Conidae*, *Cypraeidae*, *Dendrophylliidae*, *Diadematidae*, *Diogenidae*, *Echinometridae*, *Fasciolariidae*, *Hipponicidae*, *Holothuriidae*, *Inachidae*, *Margaritidae*, *Muricidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Palaemonidae*, *Palinuridae*, *Physaliidae*, *Plakobranchidae*, *Pocilloporidae*, *Polyceridae*, *Serpulidae*, *Stichopodidae*, *Strombidae*, *Toxopneustidae*, *Turbinidae*, *Veneridae*
-- Familien ohne Volksnamen `en`: 18/32 (56 %): *Aeolidiidae*, *Agariciidae*, *Cidaridae*, *Dendrophylliidae*, *Diadematidae*, *Echinometridae*, *Inachidae*, *Margaritidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Physaliidae*, *Plakobranchidae*, *Pocilloporidae*, *Polyceridae*, *Serpulidae*, *Stichopodidae*, *Toxopneustidae*
+- Arten ohne Volksnamen `en` in der Referenz-DB: 15/40 (38 %)
+- Familien ohne Volksnamen `de`: 31/31 (100 %): *Acanthasteridae*, *Aeolidiidae*, *Aplysiidae*, *Cidaridae*, *Conidae*, *Cypraeidae*, *Diadematidae*, *Diogenidae*, *Echinometridae*, *Fasciolariidae*, *Hipponicidae*, *Holothuriidae*, *Inachidae*, *Margaritidae*, *Muricidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Oziidae*, *Palaemonidae*, *Palinuridae*, *Physaliidae*, *Plakobranchidae*, *Polyceridae*, *Serpulidae*, *Stichopodidae*, *Strombidae*, *Toxopneustidae*, *Turbinidae*, *Veneridae*, *Zoanthidae*
+- Familien ohne Volksnamen `en`: 17/31 (55 %): *Aeolidiidae*, *Cidaridae*, *Diadematidae*, *Echinometridae*, *Inachidae*, *Margaritidae*, *Ophidiasteridae*, *Ophiocomidae*, *Oreasteridae*, *Oziidae*, *Physaliidae*, *Plakobranchidae*, *Polyceridae*, *Serpulidae*, *Stichopodidae*, *Toxopneustidae*, *Zoanthidae*
 
 Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
 
 **Arten ohne zweite, unabhängige Quelle:**
 
-Keine.
+- *Holothuria inornata*: Reihenfolge-Quelle
 
 **Eine Art unter zwei Einträgen?** Deck-Arten mit gleichem Volksnamen oder gemeinsamem wissenschaftlichem Namen:
 
@@ -535,35 +612,35 @@ Keine.
 | 9 | *Pharia pyramidata* | 618 | 446 | native ×1 | Meer | Asteroidea |
 | 10 | *Diadema mexicanum* | 518 | 735 | native ×1 | Meer | Echinoidea |
 | 11 | *Isostichopus fuscus* | 398 | 11909 | native ×1 | Meer | Holothuroidea |
-| 12 | *Tubastraea coccinea* | 393 | 600 | native ×1 | Meer | Hexacorallia |
-| 13 | *Panulirus inflatus* | 358 | 5 | – | Meer | Malacostraca |
-| 14 | *Aplysia californica* | 305 | 29 | native ×1 | Meer | Gastropoda |
-| 15 | *Acanthaster ellisii* (Quelle: *Acanthaster solaris*) | 291 | 57 | native ×1 | Meer | Asteroidea |
-| 16 | *Toxopneustes roseus* | 284 | 142 | native ×1 | Meer | Echinoidea |
-| 17 | *Hexaplex princeps* | 277 | 1124 | native ×1 | Meer | Gastropoda |
-| 18 | *Holothuria lubrica* | 266 | – | native ×1 | Meer | Holothuroidea |
-| 19 | *Titanostrombus galeatus* | 260 | 43 | native ×1 | Meer | Gastropoda |
-| 20 | *Panulirus penicillatus* | 245 | 10978 | native ×2 | Meer | Malacostraca |
-| 21 | *Panulirus gracilis* | 231 | 6986 | native ×1 | Meer | Malacostraca |
-| 22 | *Ophiocoma aethiops* | 216 | 130 | native ×1 | Meer | Ophiuroidea |
-| 23 | *Macrocypraea cervinetta* | 215 | 99 | – | Meer | Gastropoda |
-| 24 | *Tambja mullineri* | 203 | 221 | endemic ×1 | Meer | Gastropoda |
-| 25 | *Spurilla braziliana* | 188 | 5 | – | Meer | Gastropoda |
-| 26 | *Triplofusus princeps* | 170 | 244 | – | Meer | Gastropoda |
-| 27 | *Megapitaria squalida* | 169 | 148 | native ×1 | Meer | Bivalvia |
-| 28 | *Pinctada mazatlanica* | 169 | 58 | native ×1 | Meer | Bivalvia |
-| 29 | *Stenorhynchus debilis* | 165 | 201 | native ×1 | Meer | Malacostraca |
-| 30 | *Calcinus explorator* | 151 | 42 | native ×1 | Meer | Malacostraca |
-| 31 | *Turbo fluctuosus* | 148 | 87 | – | Meer | Gastropoda |
-| 32 | *Conus purpurascens* | 146 | 146 | native ×1 | Meer | Gastropoda |
-| 33 | *Conus nux* | 141 | 110 | native ×1 | Meer | Gastropoda |
-| 34 | *Pavona gigantea* (Highlight; 71 Beobachter) | 139 | 592 | native ×2 | Meer | Hexacorallia |
-| 35 | *Phyllonotus erythrostomus* | 137 | 59 | – | Meer | Gastropoda |
-| 36 | *Holothuria atra* | 132 | 124 | native ×1 | Meer | Holothuroidea |
-| 37 | *Pilosabia trigona* | 121 | 57 | native ×1 | Meer | Gastropoda |
-| 38 | *Spirobranchus incrassatus* | 119 | – | native ×1 | Meer | Polychaeta |
-| 141 | *Hymenocera picta* (Highlight; 30 Beobachter) | 33 | 4 | native ×1 | Meer | Malacostraca |
-| 228 | *Pocillopora damicornis* (Highlight; 14 Beobachter) | 18 | 93 | – | Meer | Hexacorallia |
+| 12 | *Panulirus inflatus* | 358 | 5 | – | Meer | Malacostraca |
+| 13 | *Aplysia californica* | 305 | 29 | native ×1 | Meer | Gastropoda |
+| 14 | *Acanthaster ellisii* (Quelle: *Acanthaster solaris*) | 291 | 57 | native ×1 | Meer | Asteroidea |
+| 15 | *Toxopneustes roseus* | 284 | 142 | native ×1 | Meer | Echinoidea |
+| 16 | *Hexaplex princeps* | 277 | 1124 | native ×1 | Meer | Gastropoda |
+| 17 | *Holothuria lubrica* | 266 | – | native ×1 | Meer | Holothuroidea |
+| 18 | *Titanostrombus galeatus* | 260 | 43 | native ×1 | Meer | Gastropoda |
+| 19 | *Panulirus penicillatus* | 245 | 10978 | native ×2 | Meer | Malacostraca |
+| 20 | *Panulirus gracilis* | 231 | 6986 | native ×1 | Meer | Malacostraca |
+| 21 | *Ophiocoma aethiops* | 216 | 130 | native ×1 | Meer | Ophiuroidea |
+| 22 | *Macrocypraea cervinetta* | 215 | 99 | – | Meer | Gastropoda |
+| 23 | *Tambja mullineri* | 203 | 221 | endemic ×1 | Meer | Gastropoda |
+| 24 | *Spurilla braziliana* | 188 | 5 | – | Meer | Gastropoda |
+| 25 | *Triplofusus princeps* | 170 | 244 | – | Meer | Gastropoda |
+| 26 | *Megapitaria squalida* | 169 | 148 | native ×1 | Meer | Bivalvia |
+| 27 | *Pinctada mazatlanica* | 169 | 58 | native ×1 | Meer | Bivalvia |
+| 28 | *Stenorhynchus debilis* | 165 | 201 | native ×1 | Meer | Malacostraca |
+| 29 | *Calcinus explorator* | 151 | 42 | native ×1 | Meer | Malacostraca |
+| 30 | *Turbo fluctuosus* | 148 | 87 | – | Meer | Gastropoda |
+| 31 | *Conus purpurascens* | 146 | 146 | native ×1 | Meer | Gastropoda |
+| 32 | *Conus nux* | 141 | 110 | native ×1 | Meer | Gastropoda |
+| 33 | *Phyllonotus erythrostomus* | 137 | 59 | – | Meer | Gastropoda |
+| 34 | *Holothuria atra* | 132 | 124 | native ×1 | Meer | Holothuroidea |
+| 35 | *Pilosabia trigona* | 121 | 57 | native ×1 | Meer | Gastropoda |
+| 36 | *Spirobranchus incrassatus* | 119 | – | native ×1 | Meer | Polychaeta |
+| 37 | *Holothuria inornata* | 116 | – | – | Meer | Holothuroidea |
+| 38 | *Ozius verreauxii* | 114 | 28 | native ×1 | Meer | Malacostraca |
+| 39 | *Palythoa mutuki* | 114 | – | native ×1 | Meer | Hexacorallia |
+| 135 | *Hymenocera picta* (Highlight; 30 Beobachter) | 33 | 4 | native ×1 | Meer | Malacostraca |
 
 ### Grenzfälle
 
@@ -571,27 +648,27 @@ Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
 |---|---|---|---|---|---|---|---|
-| 28 | *Pinctada mazatlanica* | 169 | 58 | native ×1 | Meer | Bivalvia | ja |
-| 29 | *Stenorhynchus debilis* | 165 | 201 | native ×1 | Meer | Malacostraca | ja |
-| 30 | *Calcinus explorator* | 151 | 42 | native ×1 | Meer | Malacostraca | ja |
-| 31 | *Turbo fluctuosus* | 148 | 87 | – | Meer | Gastropoda | ja |
-| 32 | *Conus purpurascens* | 146 | 146 | native ×1 | Meer | Gastropoda | ja |
-| 33 | *Conus nux* | 141 | 110 | native ×1 | Meer | Gastropoda | ja |
-| 35 | *Phyllonotus erythrostomus* | 137 | 59 | – | Meer | Gastropoda | ja |
-| 36 | *Holothuria atra* | 132 | 124 | native ×1 | Meer | Holothuroidea | ja |
-| 37 | *Pilosabia trigona* | 121 | 57 | native ×1 | Meer | Gastropoda | ja |
-| 38 | *Spirobranchus incrassatus* | 119 | – | native ×1 | Meer | Polychaeta | ja |
+| 30 | *Turbo fluctuosus* | 148 | 87 | – | Meer | Gastropoda | ja |
+| 31 | *Conus purpurascens* | 146 | 146 | native ×1 | Meer | Gastropoda | ja |
+| 32 | *Conus nux* | 141 | 110 | native ×1 | Meer | Gastropoda | ja |
+| 33 | *Phyllonotus erythrostomus* | 137 | 59 | – | Meer | Gastropoda | ja |
+| 34 | *Holothuria atra* | 132 | 124 | native ×1 | Meer | Holothuroidea | ja |
+| 35 | *Pilosabia trigona* | 121 | 57 | native ×1 | Meer | Gastropoda | ja |
+| 36 | *Spirobranchus incrassatus* | 119 | – | native ×1 | Meer | Polychaeta | ja |
+| 37 | *Holothuria inornata* | 116 | – | – | Meer | Holothuroidea | ja |
+| 38 | *Ozius verreauxii* | 114 | 28 | native ×1 | Meer | Malacostraca | ja |
+| 39 | *Palythoa mutuki* | 114 | – | native ×1 | Meer | Hexacorallia | ja |
 | | **Grenze** | | | | | | |
-| 39 | *Holothuria inornata* | 116 | – | – | Meer | ? | nein |
-| 40 | *Glycymeris gigantea* | 114 | 51 | – | Meer | ? | nein |
-| 41 | *Ozius verreauxii* | 114 | 28 | native ×1 | Meer | ? | nein |
-| 42 | *Palythoa mutuki* | 114 | – | native ×1 | Meer | ? | nein |
-| 43 | *Exaiptasia diaphana* | 109 | 13 | – | Meer | ? | nein |
-| 44 | *Architectonica nobilis* | 99 | 51 | – | Meer | ? | nein |
-| 45 | *Crucibulum scutellatum* | 98 | 114 | native ×1 | Meer | ? | nein |
-| 46 | *Conus gladiator* | 96 | 65 | native ×1 | Meer | ? | nein |
-| 47 | *Cerithium maculosum* | 95 | 7 | – | Meer | ? | nein |
-| 48 | *Fissurella virescens* | 94 | 49 | native ×1 | Meer | ? | nein |
+| 40 | *Exaiptasia diaphana* | 109 | 13 | – | Meer | ? | nein |
+| 41 | *Architectonica nobilis* | 99 | 51 | – | Meer | ? | nein |
+| 42 | *Crucibulum scutellatum* | 98 | 114 | native ×1 | Meer | ? | nein |
+| 43 | *Conus gladiator* | 96 | 65 | native ×1 | Meer | ? | nein |
+| 44 | *Cerithium maculosum* | 95 | 7 | – | Meer | ? | nein |
+| 45 | *Fissurella virescens* | 94 | 49 | native ×1 | Meer | ? | nein |
+| 46 | *Palaemon ritteri* | 93 | 39 | native ×1 | Meer | ? | nein |
+| 47 | *Astropyga pulvinata* | 90 | 20 | native ×1 | Meer | ? | nein |
+| 48 | *Eurythoe complanata* | 90 | 83 | native ×1 | Meer | ? | nein |
+| 49 | *Modiolus capax* | 90 | 67 | native ×1 | Meer | ? | nein |
 
 ### Nicht aufgelöste Namen
 

@@ -384,8 +384,133 @@ Je 10 Arten vor und nach jeder Level-Grenze, in der Reihenfolge, in der die Leve
 Das Rezept nennt keinen Führer.
 ## Änderungen gegenüber dem bestehenden Deck
 
-- neu: 0
-- entfallen: 1: *Hippocampus kuda*
+- neu: 40: *Acanthastrea pachysepta*, *Acropora florida*, *Acropora gemmifera*, *Acropora humilis*, *Acropora millepora*, *Acropora muricata*, *Acropora spathulata*, *Astrea curta*, *Chicoreus ramosus*, *Diploastrea heliopora*, *Duncanopsammia peltata*, *Echinopora horrida*, *Echinopora lamellosa*, *Fimbriaphyllia ancora*, *Fungia fungites*, *Galaxea fascicularis*, *Heliofungia actiniformis*, *Herpolitha limax*, *Isopora palifera*, *Leptoria phrygia*, *Merulina scabricula*, *Montipora digitata*, *Mycedium elephantotus*, *Pachyseris rugosa*, *Pachyseris speciosa*, *Pavona cactus*, *Pavona decussata*, *Pavona varians*, *Pectinia lactuca*, *Physogyra lichtensteini*, *Plerogyra sinuosa*, *Pocillopora grandis*, *Pocillopora verrucosa*, *Polyphyllia talpina*, *Porites cylindrica*, *Psammocora haimiana*, *Trachyphyllia geoffroyi*, *Tubastraea coccinea*, *Tubastraea micranthus*, *Turbinaria reniformis*
+- entfallen: 0
+
+## Subdeck `corals` (40)
+
+Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arten, die schon in einem Level oder einem früheren Subdeck stehen, bleiben draußen; die Führer werden nicht abgeglichen.
+
+- iNaturalist: 258 Taxa (Seiten: 1)
+- OBIS: 756 Arten mit Nachweisen außer iNaturalist
+- ausgeschlossen: 165
+  - zu wenige Nachweise: 165
+
+### iNaturalist-Namen zugeordnet
+
+Keine (`recipes/inat_names.json`).
+
+### Von Hand ausgeschlossen
+
+| Art | iNat | Grund |
+|---|---|---|
+
+### Highlights
+
+Das Rezept nennt keine.
+
+### Prüfung
+
+- Nachweis aus zwei unabhängigen Quellen (Reihenfolge-Quelle und OBIS ohne iNaturalist oder Verbreitung): 40/40 (100 %)
+- Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
+- Arten ohne Volksnamen `de` in der Referenz-DB: 33/40 (82 %)
+- Arten ohne Volksnamen `en` in der Referenz-DB: 1/40 (2 %)
+- Familien ohne Volksnamen `de`: 14/14 (100 %): *Acroporidae*, *Agariciidae*, *Dendrophylliidae*, *Euphylliidae*, *Faviidae*, *Fungiidae*, *Lobophylliidae*, *Merulinidae*, *Oculinidae*, *Pectiniidae*, *Plerogyridae*, *Pocilloporidae*, *Poritidae*, *Psammocoridae*
+- Familien ohne Volksnamen `en`: 14/14 (100 %): *Acroporidae*, *Agariciidae*, *Dendrophylliidae*, *Euphylliidae*, *Faviidae*, *Fungiidae*, *Lobophylliidae*, *Merulinidae*, *Oculinidae*, *Pectiniidae*, *Plerogyridae*, *Pocilloporidae*, *Poritidae*, *Psammocoridae*
+
+Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
+
+**Arten ohne zweite, unabhängige Quelle:**
+
+Keine.
+
+**Eine Art unter zwei Einträgen?** Deck-Arten mit gleichem Volksnamen oder gemeinsamem wissenschaftlichem Namen:
+
+- gleicher Volksname `de` „großpolypige Steinkoralle“: *Echinopora horrida*, *Mycedium elephantotus*
+- gleicher Volksname `en` „Bubble coral“: *Plerogyra sinuosa*, *Physogyra lichtensteini*
+- gleicher Volksname `en` „Cactus coral“: *Pavona decussata*, *Pavona cactus*
+- gleicher Volksname `en` „Stony coral“: *Leptoria phrygia*, *Astrea curta*
+
+### Arten
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse |
+|---|---|---|---|---|---|---|
+| 1 | *Pocillopora damicornis* | 325 | 1402 | native ×3 | Meer | Hexacorallia |
+| 2 | *Turbinaria reniformis* | 253 | 570 | native ×1 | Meer | Hexacorallia |
+| 3 | *Galaxea fascicularis* | 249 | 1098 | native ×1 | Meer | Hexacorallia |
+| 4 | *Pocillopora verrucosa* | 225 | 370 | native ×2 | Meer | Hexacorallia |
+| 5 | *Diploastrea heliopora* | 215 | 419 | native ×1 | Meer | Hexacorallia |
+| 6 | *Fimbriaphyllia ancora* | 213 | 133 | native ×2 | Meer | Hexacorallia |
+| 7 | *Fungia fungites* | 209 | 793 | native ×2 | Meer | Hexacorallia |
+| 8 | *Duncanopsammia peltata* | 194 | 405 | native ×1 | Meer | Hexacorallia |
+| 9 | *Plerogyra sinuosa* | 172 | 207 | native ×2 | Meer | Hexacorallia |
+| 10 | *Echinopora lamellosa* | 164 | 670 | native ×1 | Meer | Hexacorallia |
+| 11 | *Acropora florida* | 162 | 546 | native ×2 | Meer | Hexacorallia |
+| 12 | *Pocillopora grandis* | 161 | 178 | native ×3 | Meer | Hexacorallia |
+| 13 | *Tubastraea micranthus* | 154 | 45 | native ×1 | Meer | Hexacorallia |
+| 14 | *Acropora humilis* | 147 | 1233 | native ×3 | Meer | Hexacorallia |
+| 15 | *Acropora millepora* | 143 | 1498 | native ×3 | Meer | Hexacorallia |
+| 16 | *Pectinia lactuca* | 141 | 418 | native ×2 | Meer | Hexacorallia |
+| 17 | *Echinopora horrida* | 126 | 278 | native ×1 | Meer | Hexacorallia |
+| 18 | *Pavona decussata* | 124 | 341 | native ×2 | Meer | Hexacorallia |
+| 19 | *Heliofungia actiniformis* | 115 | 271 | native ×2 | Meer | Hexacorallia |
+| 20 | *Trachyphyllia geoffroyi* | 112 | 148 | native ×1 | Meer | Hexacorallia |
+| 21 | *Porites cylindrica* | 111 | 653 | native ×1 | Meer | Hexacorallia |
+| 22 | *Montipora digitata* | 106 | 224 | native ×3 | Meer | Hexacorallia |
+| 23 | *Herpolitha limax* | 104 | 507 | native ×2 | Meer | Hexacorallia |
+| 24 | *Leptoria phrygia* | 97 | 554 | native ×1 | Meer | Hexacorallia |
+| 25 | *Acropora gemmifera* | 90 | 600 | native ×3 | Meer | Hexacorallia |
+| 26 | *Physogyra lichtensteini* | 90 | 200 | native ×3 | Meer | Hexacorallia |
+| 27 | *Polyphyllia talpina* | 88 | 182 | native ×2 | Meer | Hexacorallia |
+| 28 | *Pachyseris speciosa* | 86 | 681 | native ×2 | Meer | Hexacorallia |
+| 29 | *Pavona cactus* | 84 | 261 | native ×2 | Meer | Hexacorallia |
+| 30 | *Merulina scabricula* | 82 | 155 | native ×1 | Meer | Hexacorallia |
+| 31 | *Acanthastrea pachysepta* | 80 | 386 | native ×2 | Meer | Hexacorallia |
+| 32 | *Acropora muricata* | 76 | 1076 | native ×3 | Meer | Hexacorallia |
+| 33 | *Psammocora haimiana* | 73 | 50 | native ×3 | Meer | Hexacorallia |
+| 34 | *Acropora spathulata* | 71 | 175 | native ×1 | Meer | Hexacorallia |
+| 35 | *Isopora palifera* | 70 | 749 | native ×2 | Meer | Hexacorallia |
+| 36 | *Astrea curta* | 67 | 482 | native ×3 | Meer | Hexacorallia |
+| 37 | *Tubastraea coccinea* | 67 | 20 | native ×1 | Meer | Hexacorallia |
+| 38 | *Mycedium elephantotus* | 65 | 562 | native ×1 | Meer | Hexacorallia |
+| 39 | *Pachyseris rugosa* | 60 | 306 | native ×2 | Meer | Hexacorallia |
+| 40 | *Pavona varians* | 59 | 369 | native ×2 | Meer | Hexacorallia |
+
+### Grenzfälle
+
+Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
+
+| Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
+|---|---|---|---|---|---|---|---|
+| 31 | *Acanthastrea pachysepta* | 80 | 386 | native ×2 | Meer | Hexacorallia | ja |
+| 32 | *Acropora muricata* | 76 | 1076 | native ×3 | Meer | Hexacorallia | ja |
+| 33 | *Psammocora haimiana* | 73 | 50 | native ×3 | Meer | Hexacorallia | ja |
+| 34 | *Acropora spathulata* | 71 | 175 | native ×1 | Meer | Hexacorallia | ja |
+| 35 | *Isopora palifera* | 70 | 749 | native ×2 | Meer | Hexacorallia | ja |
+| 36 | *Astrea curta* | 67 | 482 | native ×3 | Meer | Hexacorallia | ja |
+| 37 | *Tubastraea coccinea* | 67 | 20 | native ×1 | Meer | Hexacorallia | ja |
+| 38 | *Mycedium elephantotus* | 65 | 562 | native ×1 | Meer | Hexacorallia | ja |
+| 39 | *Pachyseris rugosa* | 60 | 306 | native ×2 | Meer | Hexacorallia | ja |
+| 40 | *Pavona varians* | 59 | 369 | native ×2 | Meer | Hexacorallia | ja |
+| | **Grenze** | | | | | | |
+| 41 | *Psammocora columna* | 59 | 444 | native ×3 | Meer | ? | nein |
+| 42 | *Porites rus* | 57 | 330 | native ×2 | Meer | ? | nein |
+| 43 | *Hydnophora rigida* | 55 | 301 | native ×1 | Meer | ? | nein |
+| 44 | *Millepora tenera* | 55 | 3 | – | Meer | ? | nein |
+| 45 | *Lobophyllia vitiensis* | 53 | 140 | native ×2 | Meer | ? | nein |
+| 46 | *Turbinaria bifrons* | 51 | 121 | native ×1 | Meer | ? | nein |
+| 47 | *Coelastrea aspera* | 47 | 412 | native ×1 | Meer | ? | nein |
+| 48 | *Acropora kenti* | 46 | 2 | native ×1 | Meer | ? | nein |
+| 49 | *Heteropsammia cochlea* | 46 | 298 | native ×1 | Meer | ? | nein |
+| 50 | *Stylophora pistillata* | 45 | 989 | native ×2 | Meer | ? | nein |
+
+### Nicht aufgelöste Namen
+
+<details><summary>5 Namen</summary>
+
+*Plesiastrea peroni* (46), *Fimbriaphyllia yaeyamensis* (6), *Acropora squamosa* (5), *Acropora tersa* (5), *Favites valenciennesi* (5)
+
+</details>
 
 ## Subdeck `invertebrates` (40)
 
@@ -393,8 +518,9 @@ Eigene Taxa, Größe und Filter, Reihenfolge-Quelle und Region des Rezepts. Arte
 
 - iNaturalist: 2884 Taxa (Seiten: 6)
 - OBIS: 16138 Arten mit Nachweisen außer iNaturalist
-- ausgeschlossen: 1057
+- ausgeschlossen: 1097
   - zu wenige Nachweise: 1020
+  - schon in einem anderen Subdeck: 40
   - kein Meeresfisch: 28
   - nur tiefer als die Tauchgrenze: 6
   - von Hand ausgeschlossen: 3
@@ -415,9 +541,9 @@ Keine (`recipes/inat_names.json`).
 
 | Highlight | Begründung | Rang | Belege | Status |
 |---|---|---|---|---|
-| *Odontodactylus scyllarus* | Der Pfauenfangschreckenkrebs schlägt mit seinen Keulen so schnell zu, dass Wasser verdampft; Taucher suchen ihn gezielt. | 269 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
-| *Charonia tritonis* | Das Tritonshorn frisst Dornenkronen-Seesterne und ist selten geworden, weil seine Schale begehrt ist. | 156 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
-| *Hexabranchus sanguineus* | Die Spanische Tänzerin ist die größte Nacktschnecke des Riffs und schwimmt bei Nacht mit wehendem Mantel. | 449 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
+| *Odontodactylus scyllarus* | Der Pfauenfangschreckenkrebs schlägt mit seinen Keulen so schnell zu, dass Wasser verdampft; Taucher suchen ihn gezielt. | 229 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
+| *Charonia tritonis* | Das Tritonshorn frisst Dornenkronen-Seesterne und ist selten geworden, weil seine Schale begehrt ist. | 132 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
+| *Hexabranchus sanguineus* | Die Spanische Tänzerin ist die größte Nacktschnecke des Riffs und schwimmt bei Nacht mit wehendem Mantel. | 409 | Reihenfolge-Quelle, OBIS, Verbreitung | invertebrates |
 
 ### Prüfung
 
@@ -425,8 +551,8 @@ Keine (`recipes/inat_names.json`).
 - Endemisch in einer Rezept-Region laut FishBase/SeaLifeBase: 0
 - Arten ohne Volksnamen `de` in der Referenz-DB: 22/40 (55 %)
 - Arten ohne Volksnamen `en` in der Referenz-DB: 3/40 (8 %)
-- Familien ohne Volksnamen `de`: 23/23 (100 %): *Acanthasteridae*, *Actiniidae*, *Aplysiidae*, *Cardiidae*, *Chromodorididae*, *Comatulidae*, *Cypraeidae*, *Diadematidae*, *Echinasteridae*, *Echinometridae*, *Facelinidae*, *Goniasteridae*, *Hexabranchidae*, *Holothuriidae*, *Odontodactylidae*, *Ophidiasteridae*, *Oreasteridae*, *Plakobranchidae*, *Pocilloporidae*, *Ranellidae*, *Stenopodidae*, *Stichopodidae*, *Strombidae*
-- Familien ohne Volksnamen `en`: 14/23 (61 %): *Actiniidae*, *Chromodorididae*, *Comatulidae*, *Diadematidae*, *Echinasteridae*, *Echinometridae*, *Facelinidae*, *Goniasteridae*, *Hexabranchidae*, *Ophidiasteridae*, *Oreasteridae*, *Plakobranchidae*, *Pocilloporidae*, *Stichopodidae*
+- Familien ohne Volksnamen `de`: 23/23 (100 %): *Acanthasteridae*, *Actiniidae*, *Aplysiidae*, *Cardiidae*, *Chromodorididae*, *Comatulidae*, *Cypraeidae*, *Diadematidae*, *Echinasteridae*, *Echinometridae*, *Facelinidae*, *Goniasteridae*, *Hexabranchidae*, *Holothuriidae*, *Muricidae*, *Odontodactylidae*, *Ophidiasteridae*, *Oreasteridae*, *Plakobranchidae*, *Ranellidae*, *Stenopodidae*, *Stichopodidae*, *Strombidae*
+- Familien ohne Volksnamen `en`: 13/23 (57 %): *Actiniidae*, *Chromodorididae*, *Comatulidae*, *Diadematidae*, *Echinasteridae*, *Echinometridae*, *Facelinidae*, *Goniasteridae*, *Hexabranchidae*, *Ophidiasteridae*, *Oreasteridae*, *Plakobranchidae*, *Stichopodidae*
 
 Volksnamen wie die App sie wählt (ohne Landesbezug; zur Laufzeit kann die App Namen aus iNaturalist ergänzen). Im Lernmodus Familie fragt die App den Familiennamen ab und fällt ohne Namen in der App-Sprache auf Englisch, dann auf den wissenschaftlichen Namen zurück.
 
@@ -468,20 +594,20 @@ Keine.
 | 24 | *Cypraea tigris* | 342 | 202 | native ×3 | Meer | Gastropoda |
 | 25 | *Holothuria edulis* | 322 | 277 | native ×3 | Meer | Holothuroidea |
 | 26 | *Monetaria annulus* | 322 | 426 | native ×2 | Meer | Gastropoda |
-| 27 | *Pocillopora damicornis* | 317 | 1397 | native ×3 | Meer | Hexacorallia |
-| 28 | *Goniobranchus fidelis* | 304 | 48 | native ×1 | Meer | Gastropoda |
-| 29 | *Hippopus hippopus* | 299 | 200 | native ×3 | Meer | Bivalvia |
-| 30 | *Aplysia argus* | 285 | 1 | native ×2 | Meer | Gastropoda |
-| 31 | *Lambis lambis* | 275 | 359 | native ×3 | Meer | Gastropoda |
-| 32 | *Plakobranchus ocellatus* | 269 | 56 | native ×1 | Meer | Gastropoda |
-| 33 | *Erronea errones* | 261 | 424 | native ×1 | Meer | Gastropoda |
-| 34 | *Fromia indica* | 261 | 253 | native ×1 | Meer | Asteroidea |
-| 35 | *Diadema setosum* | 259 | 40 | native ×1 | Meer | Echinoidea |
-| 36 | *Stenopus hispidus* | 256 | 57 | native ×1 | Meer | Malacostraca |
-| 37 | *Anneissia bennetti* | 248 | 25 | native ×1 | Meer | Crinoidea |
-| 156 | *Charonia tritonis* (Highlight; 51 Beobachter) | 90 | 41 | native ×2 | Meer | Gastropoda |
-| 269 | *Odontodactylus scyllarus* (Highlight; 31 Beobachter) | 51 | 18 | native ×2 | Meer | Malacostraca |
-| 449 | *Hexabranchus sanguineus* (Highlight; 20 Beobachter) | 27 | 31 | native ×2 | Meer | Gastropoda |
+| 27 | *Goniobranchus fidelis* | 304 | 48 | native ×1 | Meer | Gastropoda |
+| 28 | *Hippopus hippopus* | 299 | 200 | native ×3 | Meer | Bivalvia |
+| 29 | *Aplysia argus* | 285 | 1 | native ×2 | Meer | Gastropoda |
+| 30 | *Lambis lambis* | 275 | 359 | native ×3 | Meer | Gastropoda |
+| 31 | *Plakobranchus ocellatus* | 269 | 56 | native ×1 | Meer | Gastropoda |
+| 32 | *Erronea errones* | 261 | 424 | native ×1 | Meer | Gastropoda |
+| 33 | *Fromia indica* | 261 | 253 | native ×1 | Meer | Asteroidea |
+| 34 | *Diadema setosum* | 259 | 40 | native ×1 | Meer | Echinoidea |
+| 35 | *Stenopus hispidus* | 256 | 57 | native ×1 | Meer | Malacostraca |
+| 36 | *Anneissia bennetti* | 248 | 25 | native ×1 | Meer | Crinoidea |
+| 37 | *Chicoreus ramosus* | 245 | 36 | native ×2 | Meer | Gastropoda |
+| 132 | *Charonia tritonis* (Highlight; 51 Beobachter) | 90 | 41 | native ×2 | Meer | Gastropoda |
+| 229 | *Odontodactylus scyllarus* (Highlight; 31 Beobachter) | 51 | 18 | native ×2 | Meer | Malacostraca |
+| 409 | *Hexabranchus sanguineus* (Highlight; 20 Beobachter) | 27 | 31 | native ×2 | Meer | Gastropoda |
 
 ### Grenzfälle
 
@@ -489,27 +615,27 @@ Je 10 Arten vor und nach der Grenze (Highlights übersprungen).
 
 | Rang | Art | iNat | OBIS ohne iNat | FishBase/SLB im Gebiet | Wasser | Klasse | Im Subdeck |
 |---|---|---|---|---|---|---|---|
-| 28 | *Goniobranchus fidelis* | 304 | 48 | native ×1 | Meer | Gastropoda | ja |
-| 29 | *Hippopus hippopus* | 299 | 200 | native ×3 | Meer | Bivalvia | ja |
-| 30 | *Aplysia argus* | 285 | 1 | native ×2 | Meer | Gastropoda | ja |
-| 31 | *Lambis lambis* | 275 | 359 | native ×3 | Meer | Gastropoda | ja |
-| 32 | *Plakobranchus ocellatus* | 269 | 56 | native ×1 | Meer | Gastropoda | ja |
-| 33 | *Erronea errones* | 261 | 424 | native ×1 | Meer | Gastropoda | ja |
-| 34 | *Fromia indica* | 261 | 253 | native ×1 | Meer | Asteroidea | ja |
-| 35 | *Diadema setosum* | 259 | 40 | native ×1 | Meer | Echinoidea | ja |
-| 36 | *Stenopus hispidus* | 256 | 57 | native ×1 | Meer | Malacostraca | ja |
-| 37 | *Anneissia bennetti* | 248 | 25 | native ×1 | Meer | Crinoidea | ja |
+| 28 | *Hippopus hippopus* | 299 | 200 | native ×3 | Meer | Bivalvia | ja |
+| 29 | *Aplysia argus* | 285 | 1 | native ×2 | Meer | Gastropoda | ja |
+| 30 | *Lambis lambis* | 275 | 359 | native ×3 | Meer | Gastropoda | ja |
+| 31 | *Plakobranchus ocellatus* | 269 | 56 | native ×1 | Meer | Gastropoda | ja |
+| 32 | *Erronea errones* | 261 | 424 | native ×1 | Meer | Gastropoda | ja |
+| 33 | *Fromia indica* | 261 | 253 | native ×1 | Meer | Asteroidea | ja |
+| 34 | *Diadema setosum* | 259 | 40 | native ×1 | Meer | Echinoidea | ja |
+| 35 | *Stenopus hispidus* | 256 | 57 | native ×1 | Meer | Malacostraca | ja |
+| 36 | *Anneissia bennetti* | 248 | 25 | native ×1 | Meer | Crinoidea | ja |
+| 37 | *Chicoreus ramosus* | 245 | 36 | native ×2 | Meer | Gastropoda | ja |
 | | **Grenze** | | | | | | |
-| 38 | *Turbinaria reniformis* | 248 | 568 | native ×1 | Meer | ? | nein |
-| 39 | *Galaxea fascicularis* | 247 | 1089 | native ×1 | Meer | ? | nein |
-| 40 | *Chicoreus ramosus* | 245 | 36 | native ×2 | Meer | ? | nein |
-| 41 | *Dendrodoris nigra* | 242 | 46 | native ×1 | Meer | ? | nein |
-| 42 | *Didemnum molle* | 242 | 99 | native ×1 | Meer | ? | nein |
-| 43 | *Chromodoris lochi* | 240 | 81 | native ×1 | Meer | ? | nein |
-| 44 | *Dardanus megistos* | 238 | 35 | native ×2 | Meer | ? | nein |
-| 45 | *Holothuria fuscopunctata* | 237 | – | native ×2 | Meer | ? | nein |
-| 46 | *Halgerda willeyi* | 236 | 9 | native ×2 | Meer | ? | nein |
-| 47 | *Panulirus versicolor* | 235 | 27 | native ×2 | Meer | ? | nein |
+| 38 | *Dendrodoris nigra* | 242 | 46 | native ×1 | Meer | ? | nein |
+| 39 | *Didemnum molle* | 242 | 99 | native ×1 | Meer | ? | nein |
+| 40 | *Chromodoris lochi* | 240 | 81 | native ×1 | Meer | ? | nein |
+| 41 | *Dardanus megistos* | 238 | 35 | native ×2 | Meer | ? | nein |
+| 42 | *Holothuria fuscopunctata* | 237 | – | native ×2 | Meer | ? | nein |
+| 43 | *Halgerda willeyi* | 236 | 9 | native ×2 | Meer | ? | nein |
+| 44 | *Panulirus versicolor* | 235 | 27 | native ×2 | Meer | ? | nein |
+| 45 | *Linckia multifora* | 230 | 291 | native ×2 | Meer | ? | nein |
+| 46 | *Pearsonothuria graeffei* | 227 | 187 | native ×2 | Meer | ? | nein |
+| 47 | *Chromodoris elisabethina* | 216 | 65 | native ×1 | Meer | ? | nein |
 
 ### Nicht aufgelöste Namen
 

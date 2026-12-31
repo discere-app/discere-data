@@ -157,6 +157,10 @@
           "minItems": 1,
           "uniqueItems": true,
           "items": { "$ref": "#/$defs/scientificName" }
+        },
+        "learningMode": {
+          "description": "What this subdeck asks for after import, if it differs from the deck's learningMode, e.g. the genus for the stony corals of a deck learnt by family. If missing, the deck's. Like the deck's, applies only to the first import. An app that does not know the field asks the subdeck in the deck's mode, which is why it raises no formatVersion.",
+          "$ref": "#/properties/learningMode"
         }
       }
     }
